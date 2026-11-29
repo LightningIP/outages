@@ -615,6 +615,21 @@
 		"record_path": "outages/2026/10/MNT-1M59FCB4E.json"
 	},
 	{
+		"reference": "MNT-1M8MRKG7B",
+		"title": "Planned maintenance: NBN services connected via Nerang (QLD)",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "regional",
+			"service_count": 3
+		},
+		"lifecycle": {
+			"start_date": "2026-12-16T13:00:00.000Z",
+			"end_date": "2026-12-16T20:00:00.000Z"
+		},
+		"record_path": "outages/2026/11/MNT-1M8MRKG7B.json"
+	},
+	{
 		"reference": "MNT-1M79RDW80",
 		"title": "Planned nbn maintenance - Upper Mt Gravatt QLD",
 		"planned": true,
