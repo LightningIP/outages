@@ -135,21 +135,6 @@
 		"record_path": "outages/2026/11/MNT-1M6DK21DC.json"
 	},
 	{
-		"reference": "MNT-1M79JTFSJ",
-		"title": "Planned nbn network capacity upgrade – NSW",
-		"planned": true,
-		"impact": {
-			"customer": true,
-			"impact_scope": null,
-			"service_count": 2
-		},
-		"lifecycle": {
-			"start_date": "2026-11-29T13:00:00.000Z",
-			"end_date": "2026-11-29T19:00:00.000Z"
-		},
-		"record_path": "outages/2026/11/MNT-1M79JTFSJ.json"
-	},
-	{
 		"reference": "MNT-1M8325EJA",
 		"title": "nbn network maintenance affecting some nbn services",
 		"planned": true,
@@ -523,6 +508,21 @@
 			"end_date": "2026-11-29T19:00:00.000Z"
 		},
 		"record_path": "outages/2026/11/MNT-1M8HMSM31.json"
+	},
+	{
+		"reference": "MNT-1M79JTFSJ",
+		"title": "Planned nbn network capacity upgrade – NSW",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": null,
+			"service_count": 2
+		},
+		"lifecycle": {
+			"start_date": "2026-11-29T13:00:00.000Z",
+			"end_date": "2026-11-29T19:00:00.000Z"
+		},
+		"record_path": "outages/2026/11/MNT-1M79JTFSJ.json"
 	},
 	{
 		"reference": "MNT-1M71PCTKG",
