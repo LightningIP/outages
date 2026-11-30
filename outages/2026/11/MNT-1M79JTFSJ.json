@@ -35,7 +35,7 @@
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
 		"resolved_at": "2026-11-29T17:56:43.240Z",
-		"closed_at": null
+		"closed_at": "2026-11-30T18:36:24.121Z"
 	},
 	"cause": {
 		"reason": "Planned nbn network capacity upgrade",
