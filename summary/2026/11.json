@@ -630,6 +630,21 @@
 		"record_path": "outages/2026/11/MNT-1M8MRKG7B.json"
 	},
 	{
+		"reference": "MNT-1M8N2NC6F",
+		"title": "nbn network capacity upgrade – NSW",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": null,
+			"service_count": 7
+		},
+		"lifecycle": {
+			"start_date": "2027-01-14T13:00:00.000Z",
+			"end_date": "2027-01-14T19:00:00.000Z"
+		},
+		"record_path": "outages/2026/11/MNT-1M8N2NC6F.json"
+	},
+	{
 		"reference": "MNT-1M79RDW80",
 		"title": "Planned nbn maintenance - Upper Mt Gravatt QLD",
 		"planned": true,
