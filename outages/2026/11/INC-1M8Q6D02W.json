@@ -1,0 +1,54 @@
+{
+	"reference": "INC-1M8Q6D02W",
+	"title": "Internet service disruption - Forest Reefs, NSW",
+	"type": "incident",
+	"planned": false,
+	"category": "internet",
+	"status": "investigating",
+	"current_summary": "One Lightning IP internet service in Forest Reefs, NSW is affected. The fault was reported at 7:58 am AEDT on 1 December 2026, and no restoration estimate has been provided yet.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "site",
+		"service_count": 1,
+		"service_types": [
+			"NBN - Fixed Wireless"
+		],
+		"states": [
+			"NSW"
+		],
+		"suburbs": [
+			"SPRINGSIDE"
+		],
+		"postcodes": [
+			"2800"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-11-30T20:58:23.000Z",
+		"detected_at": null,
+		"scheduled_start": null,
+		"scheduled_end": null,
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": null,
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-11-30T21:39:39.799Z",
+			"content": "One Lightning IP internet service in Forest Reefs, NSW is affected. The fault was reported at 7:58 am AEDT on 1 December 2026, and no restoration estimate has been provided yet.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
