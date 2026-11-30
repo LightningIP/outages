@@ -13,5 +13,20 @@
 			"end_date": "2026-11-29T14:29:43.017Z"
 		},
 		"record_path": "outages/2026/11/MNT-1M8HMSM31.json"
+	},
+	{
+		"reference": "MNT-1M79RDW80",
+		"title": "Planned nbn maintenance - Upper Mt Gravatt QLD",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-11-30T14:00:00.000Z",
+			"end_date": "2026-11-30T16:23:22.797Z"
+		},
+		"record_path": "outages/2026/11/MNT-1M79RDW80.json"
 	}
 ]
