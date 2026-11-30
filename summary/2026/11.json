@@ -870,6 +870,21 @@
 		"record_path": "outages/2026/11/INC-1M7BCFV8D.json"
 	},
 	{
+		"reference": "INC-1M8Q6D02W",
+		"title": "Internet service disruption - Forest Reefs, NSW",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "site",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-11-30T20:58:23.000Z",
+			"end_date": null
+		},
+		"record_path": "outages/2026/11/INC-1M8Q6D02W.json"
+	},
+	{
 		"reference": "MNT-1M44S8RD4",
 		"title": "Planned NBN maintenance – Merrimac and Southport (QLD)",
 		"planned": true,
