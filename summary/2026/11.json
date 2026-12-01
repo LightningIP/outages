@@ -735,21 +735,6 @@
 		"record_path": "outages/2026/10/MNT-1M44E3P3M.json"
 	},
 	{
-		"reference": "MNT-1M79QD4JP",
-		"title": "Helensvale QLD - nbn network upgrade",
-		"planned": true,
-		"impact": {
-			"customer": true,
-			"impact_scope": "local",
-			"service_count": 1
-		},
-		"lifecycle": {
-			"start_date": "2026-11-30T14:00:00.000Z",
-			"end_date": "2026-11-30T16:25:34.377Z"
-		},
-		"record_path": "outages/2026/11/MNT-1M79QD4JP.json"
-	},
-	{
 		"reference": "MNT-1M4Q1MGGS",
 		"title": "Planned maintenance: nbn services connected via Petrie, Caboolture and Aspley (QLD)",
 		"planned": true,
@@ -808,6 +793,21 @@
 			"end_date": "2026-11-14T11:01:28.933Z"
 		},
 		"record_path": "outages/2026/11/INC-1M7A8AQN7.json"
+	},
+	{
+		"reference": "MNT-1M79QD4JP",
+		"title": "Helensvale QLD - nbn network upgrade",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-11-30T14:00:00.000Z",
+			"end_date": "2026-11-30T16:25:34.377Z"
+		},
+		"record_path": "outages/2026/11/MNT-1M79QD4JP.json"
 	},
 	{
 		"reference": "MNT-1M6DEZG4D",
