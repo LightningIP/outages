@@ -1,0 +1,46 @@
+{
+	"reference": "INC-1M8QJCEEH",
+	"title": "Possible NBN outage – Geraldton, WA",
+	"type": "incident",
+	"planned": false,
+	"category": "internet",
+	"status": "investigating",
+	"current_summary": "We are aware of a possible outage affecting some NBN services in the Geraldton area of Western Australia. Our team is investigating. We don't yet have a restoration estimate, and we will share more information as soon as we have it.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "regional",
+		"service_count": 0,
+		"service_types": null,
+		"states": null,
+		"suburbs": null,
+		"postcodes": null
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-01T00:53:54.414Z",
+		"detected_at": null,
+		"scheduled_start": null,
+		"scheduled_end": null,
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": null,
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-01T00:53:54.432Z",
+			"content": "We are aware of a possible outage affecting some NBN services in the Geraldton area of Western Australia. This was first reported at 8:53 AM AWST on 1 December 2026. Our team is investigating. We don't yet have an estimated restoration time, and we will share more information as soon as it is available.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
