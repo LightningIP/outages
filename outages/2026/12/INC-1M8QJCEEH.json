@@ -4,8 +4,8 @@
 	"type": "incident",
 	"planned": false,
 	"category": "internet",
-	"status": "identified",
-	"current_summary": "Some NBN services in the Geraldton area of Western Australia are affected by an outage. The issue has been confirmed as a fault on an upstream carrier's backhaul network between Perth and Rig Road. The carrier is still working to find the exact location of the cut. We don't yet have a restoration estimate, and we will share more information as soon as we have it.",
+	"status": "work_underway",
+	"current_summary": "Some NBN services in the Geraldton area of Western Australia are affected by an outage caused by damage to an upstream carrier's backhaul cable between Perth and Rig Road. The carrier's field technicians have found the damaged cable and are assessing the extent of the damage and the repairs needed. Restoration planning is underway. We don't yet have a restoration estimate, and we will share more information as soon as we have it.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -27,7 +27,7 @@
 		"closed_at": null
 	},
 	"cause": {
-		"reason": "Fault on an upstream carrier's backhaul network between Perth and Rig Road, WA",
+		"reason": "Damaged cable on an upstream carrier's backhaul network between Perth and Rig Road, WA",
 		"detailed": null,
 		"root": null,
 		"weather_related": null,
@@ -45,6 +45,13 @@
 		{
 			"update_time": "2026-12-01T02:46:40.382Z",
 			"content": "We have confirmed that the Geraldton NBN outage is caused by a fault on an upstream carrier's backhaul network. As of 10:46 AM AWST, the carrier has narrowed the problem to a section between Perth and Rig Road in WA and is working to locate the cut. There is no restoration estimate yet. We will update you when the carrier provides more information.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-01T05:42:15.737Z",
+			"content": "The carrier's field technicians have located the damaged cable between Perth and Rig Road and, as of 1:42 PM AWST, are assessing the extent of the damage and the repairs needed. Restoration planning is underway. There is no restoration estimate yet, and we will update you once the carrier has confirmed repair timeframes.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
