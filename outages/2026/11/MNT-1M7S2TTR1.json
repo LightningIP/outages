@@ -5,7 +5,7 @@
 	"planned": true,
 	"category": "internet",
 	"status": "scheduled",
-	"current_summary": "Planned maintenance is scheduled for nbn services connected through the Lonsdale Depot Point of Interconnect (POI) in South Australia. The maintenance window runs from 10:00pm Monday 7 December to 7:00am Tuesday 8 December (Adelaide time). Some nbn services connected through this POI may be affected for up to 8 hours during the window.",
+	"current_summary": "Planned maintenance is scheduled for nbn services connected through the Lonsdale Depot Point of Interconnect (POI) in South Australia. The maintenance window runs from 10:00pm Wednesday 20 January to 7:00am Thursday 21 January (Adelaide time). Some nbn services connected through this POI may be affected for up to 8 hours during the window.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -19,8 +19,8 @@
 	"lifecycle": {
 		"opened_at": "2026-11-19T04:26:34.843Z",
 		"detected_at": null,
-		"scheduled_start": "2026-12-07T11:30:00.000Z",
-		"scheduled_end": "2026-12-07T20:30:00.000Z",
+		"scheduled_start": "2027-01-20T11:30:00.000Z",
+		"scheduled_end": "2027-01-20T20:30:00.000Z",
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
 		"resolved_at": null,
@@ -38,6 +38,13 @@
 		{
 			"update_time": "2026-11-19T04:26:34.862Z",
 			"content": "A network provider will be carrying out fibre cable cutover activities that may affect nbn services connected through the Lonsdale Depot Point of Interconnect (POI) in South Australia. The maintenance window runs from 10:00pm Monday 7 December to 7:00am Tuesday 8 December (Adelaide time). Affected services may be interrupted for up to 8 hours during this window. We will share more information if anything changes.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-01T01:00:09.483Z",
+			"content": "The planned maintenance for nbn services connected through the Lonsdale Depot POI has been rescheduled. It will no longer take place on 7 December. The new maintenance window runs from 10:00pm Wednesday 20 January to 7:00am Thursday 21 January (Adelaide time). Affected services may be interrupted for up to 8 hours during this window. We will share more information if anything changes.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
