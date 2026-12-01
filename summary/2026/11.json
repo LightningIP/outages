@@ -99,8 +99,8 @@
 			"service_count": 0
 		},
 		"lifecycle": {
-			"start_date": "2026-12-07T11:30:00.000Z",
-			"end_date": "2026-12-07T20:30:00.000Z"
+			"start_date": "2027-01-20T11:30:00.000Z",
+			"end_date": "2027-01-20T20:30:00.000Z"
 		},
 		"record_path": "outages/2026/11/MNT-1M7S2TTR1.json"
 	},
