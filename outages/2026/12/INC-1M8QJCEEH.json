@@ -4,8 +4,8 @@
 	"type": "incident",
 	"planned": false,
 	"category": "internet",
-	"status": "investigating",
-	"current_summary": "We are aware of a possible outage affecting some NBN services in the Geraldton area of Western Australia. Our team is investigating. We don't yet have a restoration estimate, and we will share more information as soon as we have it.",
+	"status": "identified",
+	"current_summary": "Some NBN services in the Geraldton area of Western Australia are affected by an outage. The issue has been confirmed as a fault on an upstream carrier's backhaul network between Perth and Rig Road. The carrier is still working to find the exact location of the cut. We don't yet have a restoration estimate, and we will share more information as soon as we have it.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -27,7 +27,7 @@
 		"closed_at": null
 	},
 	"cause": {
-		"reason": null,
+		"reason": "Fault on an upstream carrier's backhaul network between Perth and Rig Road, WA",
 		"detailed": null,
 		"root": null,
 		"weather_related": null,
@@ -38,6 +38,13 @@
 		{
 			"update_time": "2026-12-01T00:53:54.432Z",
 			"content": "We are aware of a possible outage affecting some NBN services in the Geraldton area of Western Australia. This was first reported at 8:53 AM AWST on 1 December 2026. Our team is investigating. We don't yet have an estimated restoration time, and we will share more information as soon as it is available.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-01T02:46:40.382Z",
+			"content": "We have confirmed that the Geraldton NBN outage is caused by a fault on an upstream carrier's backhaul network. As of 10:46 AM AWST, the carrier has narrowed the problem to a section between Perth and Rig Road in WA and is working to locate the cut. There is no restoration estimate yet. We will update you when the carrier provides more information.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
