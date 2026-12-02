@@ -1,20 +1,5 @@
 [
 	{
-		"reference": "INC-1M8QJCEEH",
-		"title": "Possible NBN outage – Geraldton, WA",
-		"planned": false,
-		"impact": {
-			"customer": true,
-			"impact_scope": "regional",
-			"service_count": 0
-		},
-		"lifecycle": {
-			"start_date": "2026-12-01T00:53:54.414Z",
-			"end_date": "2026-12-01T09:17:00.000Z"
-		},
-		"record_path": "outages/2026/12/INC-1M8QJCEEH.json"
-	},
-	{
 		"reference": "INC-1M8Q6D02W",
 		"title": "Internet service disruption - Forest Reefs, NSW",
 		"planned": false,
