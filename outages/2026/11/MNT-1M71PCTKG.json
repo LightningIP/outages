@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "work_underway",
-	"current_summary": "Planned fibre works are now underway on a network link between two sites in Adelaide. The works started at midnight ACDT on Friday 4 December 2026 and are scheduled to finish by 6:00 am ACDT. The link may be disrupted for up to 6 hours. Traffic is using alternate paths, so services should stay online, but some customers may notice slightly higher latency until the works are complete.",
+	"status": "resolved",
+	"current_summary": "The planned fibre works on a network link between two sites in Adelaide have finished and the link has been restored. Traffic was using alternate paths during the works, so some customers may have noticed slightly higher latency. No further action is needed.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -32,8 +32,8 @@
 		"scheduled_start": "2026-12-03T13:30:00.000Z",
 		"scheduled_end": "2026-12-03T19:30:00.000Z",
 		"estimated_restoration_at": null,
-		"actual_restoration_at": null,
-		"resolved_at": null,
+		"actual_restoration_at": "2026-12-03T19:30:00.000Z",
+		"resolved_at": "2026-12-03T19:30:00.000Z",
 		"closed_at": null
 	},
 	"cause": {
@@ -55,6 +55,13 @@
 		{
 			"update_time": "2026-12-03T13:30:01.918Z",
 			"content": "The planned fibre works on the network link between two Adelaide sites have started, as scheduled. The link may be disrupted for up to 6 hours, with works due to finish by 6:00 am ACDT today (Friday 4 December). Traffic is using alternate paths, so services should stay online, but some customers may notice slightly higher latency. We will update you when the works are complete.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-03T19:30:00.000Z",
+			"content": "The planned fibre works on the network link between two Adelaide sites were completed at 6:30 am AEDT on Friday 4 December 2026 and the link has been restored. Traffic was routed over alternate paths during the works, so some customers may have noticed slightly higher latency. No further updates are expected.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
