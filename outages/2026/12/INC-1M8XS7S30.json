@@ -4,8 +4,8 @@
 	"type": "incident",
 	"planned": false,
 	"category": "internet",
-	"status": "investigating",
-	"current_summary": "A fault in the access network is affecting one Lightning IP internet service in Lucknow, NSW. It was reported at 9:32 pm AEDT on 3 December 2026, and no restoration estimate has been provided yet.",
+	"status": "resolved",
+	"current_summary": "The fault affected one Lightning IP internet service in Lucknow, NSW. It was closed at 12:48 am AEDT on 4 December 2026.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -30,8 +30,8 @@
 		"scheduled_start": null,
 		"scheduled_end": null,
 		"estimated_restoration_at": null,
-		"actual_restoration_at": null,
-		"resolved_at": null,
+		"actual_restoration_at": "2026-12-03T13:48:09.000Z",
+		"resolved_at": "2026-12-03T13:48:09.000Z",
 		"closed_at": null
 	},
 	"cause": {
@@ -46,6 +46,13 @@
 		{
 			"update_time": "2026-12-03T10:32:09.000Z",
 			"content": "A fault in the access network is affecting one Lightning IP internet service in Lucknow, NSW. It was reported at 9:32 pm AEDT on 3 December 2026, and no restoration estimate has been provided yet.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-03T13:48:09.000Z",
+			"content": "The fault affecting the internet service in Lucknow, NSW has been closed as resolved as of 12:48 am AEDT on 4 December 2026.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
