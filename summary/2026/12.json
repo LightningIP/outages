@@ -343,5 +343,20 @@
 			"end_date": "2026-12-01T09:17:00.000Z"
 		},
 		"record_path": "outages/2026/12/INC-1M8QJCEEH.json"
+	},
+	{
+		"reference": "INC-1M8XB8NH7",
+		"title": "nbn service interruption - Wagga Wagga NSW 2650",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 95
+		},
+		"lifecycle": {
+			"start_date": "2026-12-03T06:15:42.000Z",
+			"end_date": null
+		},
+		"record_path": "outages/2026/12/INC-1M8XB8NH7.json"
 	}
 ]
