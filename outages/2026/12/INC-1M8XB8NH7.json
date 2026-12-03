@@ -1,0 +1,95 @@
+{
+	"reference": "INC-1M8XB8NH7",
+	"title": "nbn service interruption - Wagga Wagga NSW 2650",
+	"type": "incident",
+	"planned": false,
+	"category": "internet",
+	"status": "resolved",
+	"current_summary": "Internet services in Wagga Wagga NSW 2650 were interrupted from about 5:15 pm AEDT on 3 December 2026. Services were restored at about 5:45 pm AEDT the same day.\n\nResolution: Fault caused by approved nbn Network planned works\n\nServices in your area have been restored following an unexpected network issue. If your service has not reconnected automatically, try restarting your Wi-Fi router and nbn Connection Box (if you have one).",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 95,
+		"service_types": [
+			"NBN - FTTC",
+			"NBN - FTTN",
+			"NBN - FTTP",
+			"NBN - Fixed Wireless"
+		],
+		"states": [
+			"NSW",
+			"VIC"
+		],
+		"suburbs": [
+			"BOOROWA",
+			"BURRUMBUTTOCK",
+			"CULCAIRN",
+			"EAST WAGGA WAGGA",
+			"ESTELLA",
+			"GEROGERY",
+			"GLENELLEN",
+			"GOBBAGOMBALIN",
+			"HOLBROOK",
+			"JINDERA",
+			"LOCKHART",
+			"MANNUS",
+			"MURRINGO",
+			"STOCKINBINGAL",
+			"TABLE TOP",
+			"TALGARNO",
+			"TEMORA",
+			"THURGOONA",
+			"TUMUT",
+			"WAGGA WAGGA",
+			"WALLA WALLA",
+			"WEST WODONGA",
+			"WIRLINGA",
+			"YOUNG"
+		],
+		"postcodes": [
+			"2586",
+			"2594",
+			"2640",
+			"2642",
+			"2644",
+			"2650",
+			"2653",
+			"2656",
+			"2659",
+			"2660",
+			"2666",
+			"2720",
+			"2725",
+			"3690",
+			"3691"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-03T06:15:42.000Z",
+		"detected_at": null,
+		"scheduled_start": null,
+		"scheduled_end": null,
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": null,
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-03T06:45:07.000Z",
+			"content": "Internet services in Wagga Wagga NSW 2650 were interrupted from about 5:15 pm AEDT on 3 December 2026. Services were restored at about 5:45 pm AEDT the same day.\n\nResolution: Fault caused by approved nbn Network planned works\n\nServices in your area have been restored following an unexpected network issue. If your service has not reconnected automatically, try restarting your Wi-Fi router and nbn Connection Box (if you have one).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
