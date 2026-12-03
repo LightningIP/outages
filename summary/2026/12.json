@@ -358,5 +358,20 @@
 			"end_date": null
 		},
 		"record_path": "outages/2026/12/INC-1M8XB8NH7.json"
+	},
+	{
+		"reference": "INC-1M8XS7S30",
+		"title": "Internet service fault - Lucknow, NSW",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "site",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-03T10:32:09.000Z",
+			"end_date": null
+		},
+		"record_path": "outages/2026/12/INC-1M8XS7S30.json"
 	}
 ]
