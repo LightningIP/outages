@@ -1,17 +1,17 @@
 [
 	{
-		"reference": "MNT-1M6FNFJJG",
-		"title": "Planned maintenance: nbn services in Victoria – fibre cable migration",
-		"planned": true,
+		"reference": "INC-1M8XS7S30",
+		"title": "Internet service fault - Lucknow, NSW",
+		"planned": false,
 		"impact": {
 			"customer": true,
-			"impact_scope": "state",
-			"service_count": 13
+			"impact_scope": "site",
+			"service_count": 1
 		},
 		"lifecycle": {
-			"start_date": "2026-12-02T13:00:00.000Z",
-			"end_date": "2026-12-02T20:00:00.000Z"
+			"start_date": "2026-12-03T10:32:09.000Z",
+			"end_date": null
 		},
-		"record_path": "outages/2026/11/MNT-1M6FNFJJG.json"
+		"record_path": "outages/2026/12/INC-1M8XS7S30.json"
 	}
 ]
