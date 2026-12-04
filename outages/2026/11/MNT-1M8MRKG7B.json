@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "scheduled",
-	"current_summary": "Planned maintenance is scheduled on the network link serving the Nerang (QLD) NBN point of interconnect. NBN services connected through this location may be affected for up to 7 hours between 11:00pm on Wednesday 16 December and 6:00am on Thursday 17 December 2026 (AEST).",
+	"status": "cancelled",
+	"current_summary": "The planned maintenance on the network link serving the Nerang (QLD) NBN point of interconnect, previously scheduled for 11:00pm Wednesday 16 December to 6:00am Thursday 17 December 2026 (AEST), has been cancelled. No service interruption is expected from this work.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -50,6 +50,13 @@
 		{
 			"update_time": "2026-11-29T22:52:00.492Z",
 			"content": "One of our network providers will be carrying out a joint repair and upgrade on the connection serving the Nerang (QLD) NBN point of interconnect. NBN services connected through this location may be affected for up to 7 hours during the maintenance window, which runs from 11:00pm on Wednesday 16 December to 6:00am on Thursday 17 December 2026 (AEST). We will share further updates if anything changes.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-04T05:32:19.088Z",
+			"content": "The planned maintenance on the connection serving the Nerang (QLD) NBN point of interconnect, scheduled for 11:00pm Wednesday 16 December to 6:00am Thursday 17 December 2026 (AEST), has been cancelled. NBN services connected through this location are no longer expected to be affected during that window. If the work is rescheduled, we will publish a new notice.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
