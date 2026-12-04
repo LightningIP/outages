@@ -345,21 +345,6 @@
 		"record_path": "outages/2026/12/INC-1M8QJCEEH.json"
 	},
 	{
-		"reference": "MNT-1M8ZFXX8F",
-		"title": "Planned maintenance: nbn services in Aspley and Caboolture (QLD)",
-		"planned": true,
-		"impact": {
-			"customer": true,
-			"impact_scope": "regional",
-			"service_count": 2
-		},
-		"lifecycle": {
-			"start_date": "2027-01-07T13:00:00.000Z",
-			"end_date": "2027-01-07T21:00:00.000Z"
-		},
-		"record_path": "outages/2026/12/MNT-1M8ZFXX8F.json"
-	},
-	{
 		"reference": "INC-1M8XS7S30",
 		"title": "Internet service fault - Lucknow, NSW",
 		"planned": false,
@@ -373,6 +358,21 @@
 			"end_date": "2026-12-03T13:48:09.000Z"
 		},
 		"record_path": "outages/2026/12/INC-1M8XS7S30.json"
+	},
+	{
+		"reference": "MNT-1M8ZFXX8F",
+		"title": "Planned maintenance: nbn services in Aspley and Caboolture (QLD)",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "regional",
+			"service_count": 2
+		},
+		"lifecycle": {
+			"start_date": "2027-01-07T13:00:00.000Z",
+			"end_date": "2027-01-07T21:00:00.000Z"
+		},
+		"record_path": "outages/2026/12/MNT-1M8ZFXX8F.json"
 	},
 	{
 		"reference": "INC-1M8XB8NH7",
