@@ -34,7 +34,7 @@
 		"estimated_restoration_at": null,
 		"actual_restoration_at": "2026-12-03T19:30:00.000Z",
 		"resolved_at": "2026-12-03T19:30:00.000Z",
-		"closed_at": null
+		"closed_at": "2026-12-04T21:01:25.437Z"
 	},
 	"cause": {
 		"reason": "Planned fibre works by a network provider on a link between two Adelaide sites.",
