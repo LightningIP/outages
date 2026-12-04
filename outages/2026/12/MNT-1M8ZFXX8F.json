@@ -1,0 +1,57 @@
+{
+	"reference": "MNT-1M8ZFXX8F",
+	"title": "Planned maintenance: nbn services in Aspley and Caboolture (QLD)",
+	"type": "maintenance",
+	"planned": true,
+	"category": "internet",
+	"status": "scheduled",
+	"current_summary": "Planned maintenance is scheduled for the nbn Points of Interconnect at Aspley and Caboolture in Queensland. The work runs from 11:00 PM on 7 January 2027 to 7:00 AM on 8 January 2027 (AEST). nbn services connected through these locations may be interrupted for up to 7 hours during that window. Two of our services are expected to be affected.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "regional",
+		"service_count": 2,
+		"service_types": [
+			"NBN - FTTP",
+			"NBN - HFC"
+		],
+		"states": [
+			"QLD"
+		],
+		"suburbs": [
+			"PELICAN WATERS",
+			"WAVELL HEIGHTS"
+		],
+		"postcodes": [
+			"4012",
+			"4551"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-04T01:20:53.967Z",
+		"detected_at": null,
+		"scheduled_start": "2027-01-07T13:00:00.000Z",
+		"scheduled_end": "2027-01-07T21:00:00.000Z",
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "Planned cable relocation and replacement work by a third party, carried out on a network provider's backhaul infrastructure.",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-04T01:20:53.981Z",
+			"content": "A network provider has advised us of planned cable relocation and replacement work, required because of third-party activity, that may affect nbn services connected through the Aspley and Caboolture Points of Interconnect in Queensland. The maintenance window is from 11:00 PM on 7 January 2027 to 7:00 AM on 8 January 2027 (AEST). During this window, affected nbn services may be interrupted for up to 7 hours. We will share any further updates as we receive them.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
