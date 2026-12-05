@@ -36,7 +36,7 @@
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
 		"resolved_at": null,
-		"closed_at": null
+		"closed_at": "2026-12-05T07:01:21.669Z"
 	},
 	"cause": {
 		"reason": "Planned joint repair and upgrade work carried out by a network provider on backhaul connectivity to the Nerang NBN point of interconnect.",
