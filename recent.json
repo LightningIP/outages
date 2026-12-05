@@ -1,5 +1,20 @@
 [
 	{
+		"reference": "MNT-1M8MRKG7B",
+		"title": "Planned maintenance: NBN services connected via Nerang (QLD)",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "regional",
+			"service_count": 3
+		},
+		"lifecycle": {
+			"start_date": "2026-12-16T13:00:00.000Z",
+			"end_date": "2026-12-16T20:00:00.000Z"
+		},
+		"record_path": "outages/2026/11/MNT-1M8MRKG7B.json"
+	},
+	{
 		"reference": "INC-1M8XS7S30",
 		"title": "Internet service fault - Lucknow, NSW",
 		"planned": false,
@@ -13,20 +28,5 @@
 			"end_date": "2026-12-03T13:48:09.000Z"
 		},
 		"record_path": "outages/2026/12/INC-1M8XS7S30.json"
-	},
-	{
-		"reference": "INC-1M8XB8NH7",
-		"title": "nbn service interruption - Wagga Wagga NSW 2650",
-		"planned": false,
-		"impact": {
-			"customer": true,
-			"impact_scope": "local",
-			"service_count": 95
-		},
-		"lifecycle": {
-			"start_date": "2026-12-03T06:15:42.000Z",
-			"end_date": "2026-12-04T07:01:24.992Z"
-		},
-		"record_path": "outages/2026/12/INC-1M8XB8NH7.json"
 	}
 ]
