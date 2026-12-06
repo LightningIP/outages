@@ -1,7 +1,7 @@
 [
 	{
-		"reference": "INC-1M949MY9A",
-		"title": "Internet service disruption - Lavington, NSW",
+		"reference": "INC-1M95VA1YM",
+		"title": "Internet service disruption - West Belford, NSW",
 		"planned": false,
 		"impact": {
 			"customer": true,
@@ -9,9 +9,9 @@
 			"service_count": 1
 		},
 		"lifecycle": {
-			"start_date": "2026-12-05T23:38:47.000Z",
+			"start_date": "2026-12-06T13:22:20.000Z",
 			"end_date": null
 		},
-		"record_path": "outages/2026/12/INC-1M949MY9A.json"
+		"record_path": "outages/2026/12/INC-1M95VA1YM.json"
 	}
 ]
