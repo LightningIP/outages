@@ -4,8 +4,8 @@
 	"type": "incident",
 	"planned": false,
 	"category": "internet",
-	"status": "investigating",
-	"current_summary": "An internet service in Lavington, NSW is affected. The issue was reported at 10:38 am AEDT on 6 December 2026, and no restoration estimate has been provided yet.\n\nnbn is working hard to resolve an unexpected network issue in your area causing a partial or total loss of connectivity to your nbn service. Using mobile data can help you stay connected if needed.",
+	"status": "resolved",
+	"current_summary": "The internet service affected in Lavington, NSW was restored at 3:40 pm AEDT on 6 December 2026.\n\nResolution: Power has been restored to nbn network equipment\n\nServices in your area have been restored following an unexpected network issue. If your service has not reconnected automatically, try restarting your Wi-Fi router and nbn Connection Box (if you have one).",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -30,22 +30,29 @@
 		"scheduled_start": null,
 		"scheduled_end": null,
 		"estimated_restoration_at": null,
-		"actual_restoration_at": null,
-		"resolved_at": null,
+		"actual_restoration_at": "2026-12-06T04:40:34.000Z",
+		"resolved_at": "2026-12-06T04:40:34.000Z",
 		"closed_at": null
 	},
 	"cause": {
-		"reason": null,
+		"reason": "Power outage affecting network equipment",
 		"detailed": null,
 		"root": null,
 		"weather_related": null,
 		"third_party_damage": null,
-		"power_related": null
+		"power_related": true
 	},
 	"updates": [
 		{
 			"update_time": "2026-12-05T23:46:32.832Z",
 			"content": "An internet service in Lavington, NSW is affected. The issue was reported at 10:38 am AEDT on 6 December 2026, and no restoration estimate has been provided yet.\n\nnbn is working hard to resolve an unexpected network issue in your area causing a partial or total loss of connectivity to your nbn service. Using mobile data can help you stay connected if needed.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-06T04:40:34.000Z",
+			"content": "The affected service in Lavington, NSW was restored at 3:40 pm AEDT on 6 December 2026 after power was restored to network equipment, and this outage is now resolved.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
