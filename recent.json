@@ -1,7 +1,7 @@
 [
 	{
-		"reference": "INC-1M8XS7S30",
-		"title": "Internet service fault - Lucknow, NSW",
+		"reference": "INC-1M949MY9A",
+		"title": "Internet service disruption - Lavington, NSW",
 		"planned": false,
 		"impact": {
 			"customer": true,
@@ -9,9 +9,9 @@
 			"service_count": 1
 		},
 		"lifecycle": {
-			"start_date": "2026-12-03T10:32:09.000Z",
-			"end_date": "2026-12-03T13:48:09.000Z"
+			"start_date": "2026-12-05T23:38:47.000Z",
+			"end_date": "2026-12-06T04:40:34.000Z"
 		},
-		"record_path": "outages/2026/12/INC-1M8XS7S30.json"
+		"record_path": "outages/2026/12/INC-1M949MY9A.json"
 	}
 ]
