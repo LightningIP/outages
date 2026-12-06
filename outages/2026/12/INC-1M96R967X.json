@@ -1,0 +1,46 @@
+{
+	"reference": "INC-1M96R967X",
+	"title": "Intermittent network device issue affecting Western Australia",
+	"type": "incident",
+	"planned": false,
+	"category": "internet",
+	"status": "investigating",
+	"current_summary": "We are aware of an issue affecting a network device at an exchange in Western Australia, which began at around 4:28 am AWST on 7 December 2026. The device is experiencing intermittent outages linked to heat. Some customers in WA may notice reduced or inconsistent internet performance. Our team is investigating and working to assess the impact and put corrective actions in place. We do not yet have an estimated restoration time.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "state",
+		"service_count": 0,
+		"service_types": null,
+		"states": null,
+		"suburbs": null,
+		"postcodes": null
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-06T20:28:28.490Z",
+		"detected_at": null,
+		"scheduled_start": null,
+		"scheduled_end": null,
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "A heat-related issue affecting a network device at an exchange in Western Australia.",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-06T20:28:28.515Z",
+			"content": "We are aware of an issue affecting a network device at an exchange in Western Australia. The device is experiencing intermittent outages linked to heat, and some customers in WA may notice reduced or inconsistent internet performance. Our team is investigating, assessing the impact and working on the corrective actions needed. We will share further updates as more information becomes available.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
