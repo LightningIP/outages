@@ -5,7 +5,7 @@
 	"planned": false,
 	"category": "internet",
 	"status": "resolved",
-	"current_summary": "The internet service affected in Lavington, NSW was restored at 3:40 pm AEDT on 6 December 2026.\n\nResolution: Power has been restored to nbn network equipment\n\nServices in your area have been restored following an unexpected network issue. If your service has not reconnected automatically, try restarting your Wi-Fi router and nbn Connection Box (if you have one).",
+	"current_summary": "The internet service affected in Lavington, NSW was restored at 3:40 pm AEDT on 6 December 2026. The vendor has since closed its incident record.\n\nResolution: Power has been restored to nbn network equipment\n\nServices in your area have been restored following an unexpected network issue. If your service has not reconnected automatically, try restarting your Wi-Fi router and nbn Connection Box (if you have one).",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
