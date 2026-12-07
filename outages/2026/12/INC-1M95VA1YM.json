@@ -32,7 +32,7 @@
 		"estimated_restoration_at": null,
 		"actual_restoration_at": "2026-12-06T17:31:58.000Z",
 		"resolved_at": "2026-12-06T17:32:59.000Z",
-		"closed_at": null
+		"closed_at": "2026-12-07T19:01:29.182Z"
 	},
 	"cause": {
 		"reason": "Network reconfiguration to restore wireless service",
