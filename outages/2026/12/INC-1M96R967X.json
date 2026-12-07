@@ -4,8 +4,8 @@
 	"type": "incident",
 	"planned": false,
 	"category": "internet",
-	"status": "identified",
-	"current_summary": "We are aware of an issue affecting a network device at an exchange in Western Australia, which began at around 4:28 am AWST on 7 December 2026. The device is experiencing intermittent outages caused by heat at the exchange. Some customers in WA may notice reduced or inconsistent internet performance. The heat issue has been confirmed, and a technician is due to attend the site at around 10:00 am AWST today to address it. We do not yet have an estimated restoration time.",
+	"status": "monitoring",
+	"current_summary": "Services affected by the network device issue at an exchange in Western Australia have been restored as of around 12:18 pm AWST on 7 December 2026. The exchange is now running cooler and there are no active alarms. We are continuing to monitor the exchange for any further issues. If you still notice problems with your internet service, please restart your modem and contact support if the problem continues.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -22,7 +22,7 @@
 		"scheduled_start": null,
 		"scheduled_end": null,
 		"estimated_restoration_at": null,
-		"actual_restoration_at": null,
+		"actual_restoration_at": "2026-12-07T04:18:45.695Z",
 		"resolved_at": null,
 		"closed_at": null
 	},
@@ -52,6 +52,13 @@
 		{
 			"update_time": "2026-12-07T01:52:41.192Z",
 			"content": "A technician is due to attend the affected exchange in Western Australia at around 10:00 am AWST today (7 December) to address the heat issue. Some WA customers may still notice reduced or inconsistent internet performance until the work is complete. We do not yet have an estimated restoration time and will update you as more information becomes available.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-07T04:18:45.695Z",
+			"content": "Services at the affected exchange in Western Australia were restored at around 12:18 pm AWST on 7 December. The exchange is now running cooler and there are no active alarms. We will continue to monitor it and will update you if any further issues arise. If you still have problems with your service, please restart your modem and contact our support team if the issue persists.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
