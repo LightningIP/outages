@@ -5,7 +5,7 @@
 	"planned": false,
 	"category": "internet",
 	"status": "identified",
-	"current_summary": "We are aware of an issue affecting a network device at an exchange in Western Australia, which began at around 4:28 am AWST on 7 December 2026. The device is experiencing intermittent outages caused by heat at the exchange. Some customers in WA may notice reduced or inconsistent internet performance. The heat issue has been confirmed, and technicians have been engaged to visit the site and address it. We do not yet have an estimated restoration time.",
+	"current_summary": "We are aware of an issue affecting a network device at an exchange in Western Australia, which began at around 4:28 am AWST on 7 December 2026. The device is experiencing intermittent outages caused by heat at the exchange. Some customers in WA may notice reduced or inconsistent internet performance. The heat issue has been confirmed, and a technician is due to attend the site at around 10:00 am AWST today to address it. We do not yet have an estimated restoration time.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -45,6 +45,13 @@
 		{
 			"update_time": "2026-12-07T00:00:22.212Z",
 			"content": "The heat issue at the exchange in Western Australia has been confirmed, and technicians have been engaged to visit the site and address it. Some WA customers may still notice reduced or inconsistent internet performance until the work is complete. We do not yet have an estimated restoration time and will update you when more information is available.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-07T01:52:41.192Z",
+			"content": "A technician is due to attend the affected exchange in Western Australia at around 10:00 am AWST today (7 December) to address the heat issue. Some WA customers may still notice reduced or inconsistent internet performance until the work is complete. We do not yet have an estimated restoration time and will update you as more information becomes available.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
