@@ -13,5 +13,20 @@
 			"end_date": "2026-12-06T17:32:59.000Z"
 		},
 		"record_path": "outages/2026/12/INC-1M95VA1YM.json"
+	},
+	{
+		"reference": "INC-1M949MY9A",
+		"title": "Internet service disruption - Lavington, NSW",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "site",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-05T23:38:47.000Z",
+			"end_date": "2026-12-06T04:40:34.000Z"
+		},
+		"record_path": "outages/2026/12/INC-1M949MY9A.json"
 	}
 ]
