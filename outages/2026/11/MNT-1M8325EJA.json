@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "work_underway",
-	"current_summary": "Maintenance on the nbn Fixed Wireless network is under way for 18 of our services in parts of NSW and VIC. The maintenance window is 1:00am to 7:00am AEDT on 9 December 2026, with a loss of connectivity of around 3 hours starting at 1:00am AEDT.\n\nnbn® is working hard to resolve a network issue in your area. This emergency work will cause a temporary loss of connectivity to your nbn service.\nUsing mobile data where available can help you stay connected if needed. Check the nbn Network Outages website periodically for the latest updates.",
+	"status": "resolved",
+	"current_summary": "The planned maintenance on nbn Fixed Wireless services in parts of NSW and VIC was completed at 5:20am AEDT on 9 December 2026. The scheduled window was 1:00am to 7:00am AEDT.\n\nnbn® is working hard to resolve a network issue in your area. This emergency work will cause a temporary loss of connectivity to your nbn service.\nUsing mobile data where available can help you stay connected if needed. Check the nbn Network Outages website periodically for the latest updates.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -43,7 +43,7 @@
 		"scheduled_end": "2026-12-08T20:00:00.000Z",
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
-		"resolved_at": null,
+		"resolved_at": "2026-12-08T18:20:44.200Z",
 		"closed_at": null
 	},
 	"cause": {
@@ -55,6 +55,13 @@
 		"power_related": null
 	},
 	"updates": [
+		{
+			"update_time": "2026-12-08T18:20:44.200Z",
+			"content": "The planned nbn maintenance has been completed as of 5:20am AEDT on 9 December 2026, ahead of the 7:00am AEDT end of the window. Affected services are no longer expected to be impacted by this work.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
 		{
 			"update_time": "2026-11-23T02:01:09.098Z",
 			"content": "The maintenance window is 1:00am to 7:00am AEDT on 9 December 2026. A loss of connectivity of around 3 hours is expected, starting at 1:00am AEDT. 18 of our nbn services are affected.\n\nnbn® is working hard to resolve a network issue in your area. This emergency work will cause a temporary loss of connectivity to your nbn service.\nUsing mobile data where available can help you stay connected if needed. Check the nbn Network Outages website periodically for the latest updates.",
