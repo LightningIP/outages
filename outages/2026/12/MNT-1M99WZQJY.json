@@ -1,0 +1,46 @@
+{
+	"reference": "MNT-1M99WZQJY",
+	"title": "Planned maintenance: nbn services connected via Horsham and Nunawading Depot POIs (VIC)",
+	"type": "maintenance",
+	"planned": true,
+	"category": "internet",
+	"status": "scheduled",
+	"current_summary": "Planned maintenance is scheduled on a fibre cable that carries nbn traffic for the Horsham and Nunawading Depot (Victoria) points of interconnect. The work is due to take place between 11:00pm on Thursday 18 February 2027 and 7:00am on Friday 19 February 2027 (Melbourne time). Some nbn services connected through these areas may be affected for up to 8 hours during that window. We will share any further information as we receive it.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "regional",
+		"service_count": 0,
+		"service_types": null,
+		"states": null,
+		"suburbs": null,
+		"postcodes": null
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-08T04:00:25.082Z",
+		"detected_at": null,
+		"scheduled_start": "2027-02-18T12:00:00.000Z",
+		"scheduled_end": "2027-02-18T20:00:00.000Z",
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "Planned fibre cable damage repair and joint upgrade work by a network provider",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-08T04:00:25.096Z",
+			"content": "A network provider has told us it will carry out planned fibre cable work (a damage repair and joint upgrade) that supports nbn services connected through the Horsham and Nunawading Depot points of interconnect in Victoria. The work is scheduled between 11:00pm on Thursday 18 February 2027 and 7:00am on Friday 19 February 2027 (Melbourne time). Some nbn services in these areas may be affected for up to 8 hours during this window. We will share any further information as we receive it.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
