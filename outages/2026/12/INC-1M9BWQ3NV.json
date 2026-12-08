@@ -1,0 +1,54 @@
+{
+	"reference": "INC-1M9BWQ3NV",
+	"title": "Internet service disruption - Jindera, NSW",
+	"type": "incident",
+	"planned": false,
+	"category": "internet",
+	"status": "investigating",
+	"current_summary": "Some internet services in Jindera, NSW are affected. The issue was reported at 8:56 am AEDT on 9 December 2026, and no restoration estimate has been provided yet.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 3,
+		"service_types": [
+			"NBN - Fixed Wireless"
+		],
+		"states": [
+			"NSW"
+		],
+		"suburbs": [
+			"JINDERA"
+		],
+		"postcodes": [
+			"2642"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-08T21:56:44.000Z",
+		"detected_at": null,
+		"scheduled_start": null,
+		"scheduled_end": null,
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": null,
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-08T21:56:44.000Z",
+			"content": "Some internet services in Jindera, NSW are affected. The issue was reported at 8:56 am AEDT on 9 December 2026, and no restoration estimate has been provided yet.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
