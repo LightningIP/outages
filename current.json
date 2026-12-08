@@ -1,20 +1,5 @@
 [
 	{
-		"reference": "MNT-1M8325EJA",
-		"title": "nbn network maintenance affecting some nbn services",
-		"planned": true,
-		"impact": {
-			"customer": true,
-			"impact_scope": null,
-			"service_count": 18
-		},
-		"lifecycle": {
-			"start_date": "2026-12-08T14:00:00.000Z",
-			"end_date": "2026-12-08T20:00:00.000Z"
-		},
-		"record_path": "outages/2026/11/MNT-1M8325EJA.json"
-	},
-	{
 		"reference": "INC-1M96R967X",
 		"title": "Intermittent network device issue affecting Western Australia",
 		"planned": false,
