@@ -4,8 +4,8 @@
 	"type": "incident",
 	"planned": false,
 	"category": "internet",
-	"status": "investigating",
-	"current_summary": "Some internet services in Jindera, NSW are affected. The issue was reported at 8:56 am AEDT on 9 December 2026, and no restoration estimate has been provided yet.",
+	"status": "resolved",
+	"current_summary": "Internet services in Jindera, NSW were affected from 8:56 am AEDT on 9 December 2026. Service was restored at about 10:26 am AEDT the same day.\n\nResolution: 3rd party network provider reconfigured network to restore wireless service\n\nServices in your area have been restored following an unexpected network issue. If your service has not reconnected automatically, try restarting your Wi-Fi router and nbn Connection Box (if you have one).",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -30,8 +30,8 @@
 		"scheduled_start": null,
 		"scheduled_end": null,
 		"estimated_restoration_at": null,
-		"actual_restoration_at": null,
-		"resolved_at": null,
+		"actual_restoration_at": "2026-12-08T23:26:55.000Z",
+		"resolved_at": "2026-12-08T23:27:56.000Z",
 		"closed_at": null
 	},
 	"cause": {
@@ -46,6 +46,13 @@
 		{
 			"update_time": "2026-12-08T21:56:44.000Z",
 			"content": "Some internet services in Jindera, NSW are affected. The issue was reported at 8:56 am AEDT on 9 December 2026, and no restoration estimate has been provided yet.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-08T23:27:56.000Z",
+			"content": "Services in Jindera, NSW have been restored as of about 10:26 am AEDT on 9 December 2026, and this outage is now resolved.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
