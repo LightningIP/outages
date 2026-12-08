@@ -30,21 +30,6 @@
 		"record_path": "outages/2026/11/MNT-1M7S2TTR1.json"
 	},
 	{
-		"reference": "MNT-1M8325EJA",
-		"title": "nbn network maintenance affecting some nbn services",
-		"planned": true,
-		"impact": {
-			"customer": true,
-			"impact_scope": null,
-			"service_count": 18
-		},
-		"lifecycle": {
-			"start_date": "2026-12-08T14:00:00.000Z",
-			"end_date": "2026-12-08T20:00:00.000Z"
-		},
-		"record_path": "outages/2026/11/MNT-1M8325EJA.json"
-	},
-	{
 		"reference": "MNT-1M85735DS",
 		"title": "Planned maintenance: NBN services connected via the Bendigo (3BEN) POI",
 		"planned": true,
@@ -88,21 +73,6 @@
 			"end_date": "2026-12-10T19:00:00.000Z"
 		},
 		"record_path": "outages/2026/11/MNT-1M85MDMEY.json"
-	},
-	{
-		"reference": "MNT-1M832J7ED",
-		"title": "Planned nbn network upgrade – Woodenbong, Ushers Hill and Bethanga",
-		"planned": true,
-		"impact": {
-			"customer": true,
-			"impact_scope": "regional",
-			"service_count": 4
-		},
-		"lifecycle": {
-			"start_date": "2026-12-08T14:00:00.000Z",
-			"end_date": "2026-12-08T19:00:00.000Z"
-		},
-		"record_path": "outages/2026/11/MNT-1M832J7ED.json"
 	},
 	{
 		"reference": "MNT-1M85W26GW",
