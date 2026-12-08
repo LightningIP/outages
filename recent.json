@@ -28,20 +28,5 @@
 			"end_date": "2026-12-08T18:20:44.200Z"
 		},
 		"record_path": "outages/2026/11/MNT-1M8325EJA.json"
-	},
-	{
-		"reference": "INC-1M95VA1YM",
-		"title": "Internet service disruption - West Belford, NSW",
-		"planned": false,
-		"impact": {
-			"customer": true,
-			"impact_scope": "site",
-			"service_count": 1
-		},
-		"lifecycle": {
-			"start_date": "2026-12-06T13:22:20.000Z",
-			"end_date": "2026-12-06T17:32:59.000Z"
-		},
-		"record_path": "outages/2026/12/INC-1M95VA1YM.json"
 	}
 ]
