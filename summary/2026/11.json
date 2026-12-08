@@ -255,21 +255,6 @@
 		"record_path": "outages/2026/11/MNT-1M85MDMEY.json"
 	},
 	{
-		"reference": "MNT-1M832J7ED",
-		"title": "Planned nbn network upgrade – Woodenbong, Ushers Hill and Bethanga",
-		"planned": true,
-		"impact": {
-			"customer": true,
-			"impact_scope": "regional",
-			"service_count": 4
-		},
-		"lifecycle": {
-			"start_date": "2026-12-08T14:00:00.000Z",
-			"end_date": "2026-12-08T19:00:00.000Z"
-		},
-		"record_path": "outages/2026/11/MNT-1M832J7ED.json"
-	},
-	{
 		"reference": "MNT-1M85W26GW",
 		"title": "nbn network software update – Albury, NSW, VIC and other areas",
 		"planned": true,
@@ -1753,5 +1738,20 @@
 			"end_date": "2026-11-15T00:45:26.000Z"
 		},
 		"record_path": "outages/2026/11/INC-1M7DJBH89.json"
+	},
+	{
+		"reference": "MNT-1M832J7ED",
+		"title": "Planned nbn network upgrade – Woodenbong, Ushers Hill and Bethanga",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "regional",
+			"service_count": 4
+		},
+		"lifecycle": {
+			"start_date": "2026-12-08T14:00:00.000Z",
+			"end_date": "2026-12-08T19:00:00.000Z"
+		},
+		"record_path": "outages/2026/11/MNT-1M832J7ED.json"
 	}
 ]
