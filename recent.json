@@ -1,5 +1,20 @@
 [
 	{
+		"reference": "MNT-1M832J7ED",
+		"title": "Planned nbn network upgrade – Woodenbong, Ushers Hill and Bethanga",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "regional",
+			"service_count": 4
+		},
+		"lifecycle": {
+			"start_date": "2026-12-08T14:00:00.000Z",
+			"end_date": "2026-12-08T18:13:25.484Z"
+		},
+		"record_path": "outages/2026/11/MNT-1M832J7ED.json"
+	},
+	{
 		"reference": "INC-1M95VA1YM",
 		"title": "Internet service disruption - West Belford, NSW",
 		"planned": false,
