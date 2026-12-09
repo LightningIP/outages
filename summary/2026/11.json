@@ -30,21 +30,6 @@
 		"record_path": "outages/2026/11/MNT-1M72AZYV0.json"
 	},
 	{
-		"reference": "MNT-1M832J7ED",
-		"title": "Planned nbn network upgrade – Woodenbong, Ushers Hill and Bethanga",
-		"planned": true,
-		"impact": {
-			"customer": true,
-			"impact_scope": "regional",
-			"service_count": 4
-		},
-		"lifecycle": {
-			"start_date": "2026-12-08T14:00:00.000Z",
-			"end_date": "2026-12-08T18:13:25.484Z"
-		},
-		"record_path": "outages/2026/11/MNT-1M832J7ED.json"
-	},
-	{
 		"reference": "MNT-1M44E2CY9",
 		"title": "Scheduled maintenance: NBN Karringal/Frankston (VIC)",
 		"planned": true,
@@ -150,6 +135,21 @@
 		"record_path": "outages/2026/11/MNT-1M6DK21DC.json"
 	},
 	{
+		"reference": "MNT-1M8325EJA",
+		"title": "nbn network maintenance affecting some nbn services",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": null,
+			"service_count": 18
+		},
+		"lifecycle": {
+			"start_date": "2026-12-08T14:00:00.000Z",
+			"end_date": "2026-12-08T18:20:44.200Z"
+		},
+		"record_path": "outages/2026/11/MNT-1M8325EJA.json"
+	},
+	{
 		"reference": "INC-1M80FWAYB",
 		"title": "nbn service disruption - Ashfield, NSW",
 		"planned": false,
@@ -193,21 +193,6 @@
 			"end_date": "2026-11-23T14:00:00.000Z"
 		},
 		"record_path": "outages/2026/11/MNT-1M835J3FY.json"
-	},
-	{
-		"reference": "MNT-1M8325EJA",
-		"title": "nbn network maintenance affecting some nbn services",
-		"planned": true,
-		"impact": {
-			"customer": true,
-			"impact_scope": null,
-			"service_count": 18
-		},
-		"lifecycle": {
-			"start_date": "2026-12-08T14:00:00.000Z",
-			"end_date": "2026-12-08T18:20:44.200Z"
-		},
-		"record_path": "outages/2026/11/MNT-1M8325EJA.json"
 	},
 	{
 		"reference": "MNT-1M4Q1K03G",
@@ -268,6 +253,21 @@
 			"end_date": "2026-12-10T19:00:00.000Z"
 		},
 		"record_path": "outages/2026/11/MNT-1M85MDMEY.json"
+	},
+	{
+		"reference": "MNT-1M832J7ED",
+		"title": "Planned nbn network upgrade – Woodenbong, Ushers Hill and Bethanga",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "regional",
+			"service_count": 4
+		},
+		"lifecycle": {
+			"start_date": "2026-12-08T14:00:00.000Z",
+			"end_date": "2026-12-08T18:13:25.484Z"
+		},
+		"record_path": "outages/2026/11/MNT-1M832J7ED.json"
 	},
 	{
 		"reference": "MNT-1M85W26GW",
