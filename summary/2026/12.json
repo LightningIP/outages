@@ -45,21 +45,6 @@
 		"record_path": "outages/2026/12/INC-1M9BWQ3NV.json"
 	},
 	{
-		"reference": "MNT-1M7PNRHF2",
-		"title": "Planned nbn network upgrade – Port Melbourne, St Kilda, Penrith and surrounding areas (VIC and NSW)",
-		"planned": true,
-		"impact": {
-			"customer": true,
-			"impact_scope": null,
-			"service_count": 1
-		},
-		"lifecycle": {
-			"start_date": "2026-12-09T13:00:00.000Z",
-			"end_date": "2026-12-09T19:00:00.000Z"
-		},
-		"record_path": "outages/2026/11/MNT-1M7PNRHF2.json"
-	},
-	{
 		"reference": "MNT-1M7S2TTR1",
 		"title": "Planned maintenance: nbn services connected via the Lonsdale Depot POI (South Australia)",
 		"planned": true,
@@ -73,6 +58,21 @@
 			"end_date": "2027-01-20T20:30:00.000Z"
 		},
 		"record_path": "outages/2026/11/MNT-1M7S2TTR1.json"
+	},
+	{
+		"reference": "MNT-1M7PNRHF2",
+		"title": "Planned nbn network upgrade – Port Melbourne, St Kilda, Penrith and surrounding areas (VIC and NSW)",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": null,
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-09T13:00:00.000Z",
+			"end_date": "2026-12-09T15:39:28.322Z"
+		},
+		"record_path": "outages/2026/11/MNT-1M7PNRHF2.json"
 	},
 	{
 		"reference": "MNT-1M85735DS",
