@@ -1,5 +1,20 @@
 [
 	{
+		"reference": "MNT-1M9CA06S0",
+		"title": "Emergency nbn network works - Lyndhurst VIC",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-09T02:30:00.000Z",
+			"end_date": "2026-12-09T03:29:04.708Z"
+		},
+		"record_path": "outages/2026/12/MNT-1M9CA06S0.json"
+	},
+	{
 		"reference": "INC-1M9BWQ3NV",
 		"title": "Internet service disruption - Jindera, NSW",
 		"planned": false,
