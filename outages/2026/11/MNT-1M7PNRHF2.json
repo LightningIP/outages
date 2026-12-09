@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "work_underway",
-	"current_summary": "Affects nbn services in Port Melbourne, St Kilda, Penrith and surrounding areas in Victoria and New South Wales. The maintenance window runs from 12:00am to 6:00am AEDT on Thursday 10 December 2026, with an interruption of up to 6 hours.\n\nThis planned network outage may be performed either during the day for safety reasons or within the maintenance window to minimise impact. Please refer to the estimated scheduled start date for confirmation.\n\nnbn® is completing scheduled works on the nbn network in your area. This will cause your nbn service to lose connection. \nUsing mobile data where available can help you stay connected while your service is offline. Minimise disruption to your routine by downloading required files and switching to offline work modes.",
+	"status": "resolved",
+	"current_summary": "The nbn network upgrade affecting Port Melbourne, St Kilda, Penrith and surrounding areas (VIC and NSW) is complete. The maintenance window was 12:00am to 6:00am AEDT on Thursday 10 December 2026.\n\nThis planned network outage may be performed either during the day for safety reasons or within the maintenance window to minimise impact. Please refer to the estimated scheduled start date for confirmation.\n\nnbn® is completing scheduled works on the nbn network in your area. This will cause your nbn service to lose connection. \nUsing mobile data where available can help you stay connected while your service is offline. Minimise disruption to your routine by downloading required files and switching to offline work modes.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -31,7 +31,7 @@
 		"scheduled_end": "2026-12-09T19:00:00.000Z",
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
-		"resolved_at": null,
+		"resolved_at": "2026-12-09T15:39:28.322Z",
 		"closed_at": null
 	},
 	"cause": {
@@ -53,6 +53,13 @@
 		{
 			"update_time": "2026-12-09T13:17:48.074Z",
 			"content": "The scheduled nbn network upgrade has started. Affected services may be offline during the maintenance window, which ends at 6:00am AEDT on Thursday 10 December 2026.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-09T15:39:28.322Z",
+			"content": "The scheduled nbn network upgrade has been completed. Affected services should now be back online.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
