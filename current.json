@@ -1,20 +1,5 @@
 [
 	{
-		"reference": "INC-1M9DY0NP9",
-		"title": "Internet service issue - Tocumwal, NSW",
-		"planned": false,
-		"impact": {
-			"customer": true,
-			"impact_scope": "site",
-			"service_count": 1
-		},
-		"lifecycle": {
-			"start_date": "2026-12-09T16:58:46.000Z",
-			"end_date": null
-		},
-		"record_path": "outages/2026/12/INC-1M9DY0NP9.json"
-	},
-	{
 		"reference": "INC-1M96R967X",
 		"title": "Intermittent network device issue affecting Western Australia",
 		"planned": false,
