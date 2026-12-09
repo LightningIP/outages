@@ -1,0 +1,54 @@
+{
+	"reference": "INC-1M9DY0NP9",
+	"title": "Internet service issue - Tocumwal, NSW",
+	"type": "incident",
+	"planned": false,
+	"category": "internet",
+	"status": "investigating",
+	"current_summary": "An internet service in Tocumwal, NSW is affected by a fault on the access network that was reported at about 3:58 am AEDT on 10 December 2026. No restoration time has been provided yet.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "site",
+		"service_count": 1,
+		"service_types": [
+			"NBN - Fixed Wireless"
+		],
+		"states": [
+			"NSW"
+		],
+		"suburbs": [
+			"TOCUMWAL"
+		],
+		"postcodes": [
+			"2714"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-09T16:58:46.000Z",
+		"detected_at": null,
+		"scheduled_start": null,
+		"scheduled_end": null,
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": null,
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-09T16:58:46.000Z",
+			"content": "An internet service in Tocumwal, NSW is affected by a fault on the access network that was reported at about 3:58 am AEDT on 10 December 2026. No restoration time has been provided yet.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
