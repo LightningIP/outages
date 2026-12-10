@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "scheduled",
-	"current_summary": "Planned maintenance is scheduled for the nbn Point of Interconnect (POI) in Bendigo, Victoria (3BEN). It will take place between 11:00 pm on Thursday 10 December 2026 and 6:00 am on Friday 11 December 2026 (Melbourne time). During this window, nbn services connected through this POI may be affected for up to 7 hours while an upstream provider upgrades a network device.",
+	"status": "work_underway",
+	"current_summary": "Planned maintenance is now underway at the nbn Point of Interconnect (POI) in Bendigo, Victoria (3BEN). The work started at 11:00 pm on Thursday 10 December 2026 (Melbourne time) and is scheduled to finish by 6:00 am on Friday 11 December 2026. While an upstream provider upgrades a network device, nbn services connected through this POI may be affected for up to 7 hours.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -48,6 +48,13 @@
 		{
 			"update_time": "2026-11-23T22:01:45.796Z",
 			"content": "We have been advised that an upstream network provider will carry out a device upgrade at the Bendigo (3BEN) nbn Point of Interconnect. The work is scheduled between 11:00 pm on Thursday 10 December 2026 and 6:00 am on Friday 11 December 2026 (Melbourne time). Some nbn services connected through this POI may be affected for up to 7 hours during this window. We will share any further information as it becomes available.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-10T12:00:03.411Z",
+			"content": "The planned maintenance at the Bendigo (3BEN) nbn Point of Interconnect started at 11:00 pm on Thursday 10 December 2026 (Melbourne time). nbn services connected through this POI may be affected for up to 7 hours, and the work is scheduled to finish by 6:00 am on Friday 11 December 2026. We will update you when the work is complete.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
