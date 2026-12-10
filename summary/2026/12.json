@@ -240,21 +240,6 @@
 		"record_path": "outages/2026/11/MNT-1M88R0XPF.json"
 	},
 	{
-		"reference": "INC-1M9EKY88V",
-		"title": "Internet service disruption – Double Bay NSW 2028",
-		"planned": false,
-		"impact": {
-			"customer": true,
-			"impact_scope": "site",
-			"service_count": 1
-		},
-		"lifecycle": {
-			"start_date": "2026-12-08T04:44:43.000Z",
-			"end_date": null
-		},
-		"record_path": "outages/2026/12/INC-1M9EKY88V.json"
-	},
-	{
 		"reference": "MNT-1M71PCTKG",
 		"title": "Planned fibre works affecting a network link in Adelaide",
 		"planned": true,
@@ -283,6 +268,21 @@
 			"end_date": "2026-12-08T23:27:56.000Z"
 		},
 		"record_path": "outages/2026/12/INC-1M9BWQ3NV.json"
+	},
+	{
+		"reference": "INC-1M9EKY88V",
+		"title": "Internet service disruption – Double Bay NSW 2028",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "site",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-08T04:44:43.000Z",
+			"end_date": null
+		},
+		"record_path": "outages/2026/12/INC-1M9EKY88V.json"
 	},
 	{
 		"reference": "MNT-1M79MV52G",
