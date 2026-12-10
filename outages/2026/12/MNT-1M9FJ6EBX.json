@@ -1,0 +1,54 @@
+{
+	"reference": "MNT-1M9FJ6EBX",
+	"title": "Planned nbn network upgrade - Lavington NSW",
+	"type": "maintenance",
+	"planned": true,
+	"category": "internet",
+	"status": "scheduled",
+	"current_summary": "Affects nbn services in Lavington NSW. The service will be offline for about 3 hours, from 6:00am to 9:00am AEDT on Tuesday 12 January 2027.\n\nField Services will be upgrading network cabling as part of a program to improve capacity on the nbn Network. During this time, customers will not be able to access the internet.\n\nnbn® is completing works to improve the nbn network capacity in your area. This will cause your nbn service to lose connection.\nUsing mobile data where available can help you stay connected while your service is offline. Minimise disruption to your routine by downloading required files and switching to offline work modes.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 1,
+		"service_types": [
+			"NBN - FTTN"
+		],
+		"states": [
+			"NSW"
+		],
+		"suburbs": [
+			"LAVINGTON"
+		],
+		"postcodes": [
+			"2641"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-07T22:57:08.000Z",
+		"detected_at": null,
+		"scheduled_start": "2027-01-11T19:00:00.000Z",
+		"scheduled_end": "2027-01-11T22:00:00.000Z",
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "Planned network capacity upgrade works on the nbn access network.",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-10T08:47:53.837Z",
+			"content": "Affects nbn services in Lavington NSW. The service will be offline for about 3 hours, from 6:00am to 9:00am AEDT on Tuesday 12 January 2027.\n\nField Services will be upgrading network cabling as part of a program to improve capacity on the nbn Network. During this time, customers will not be able to access the internet.\n\nnbn® is completing works to improve the nbn network capacity in your area. This will cause your nbn service to lose connection.\nUsing mobile data where available can help you stay connected while your service is offline. Minimise disruption to your routine by downloading required files and switching to offline work modes.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
