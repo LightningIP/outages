@@ -1,0 +1,54 @@
+{
+	"reference": "INC-1M9GB46KK",
+	"title": "nbn service disruption - Campbelltown NSW",
+	"type": "incident",
+	"planned": false,
+	"category": "internet",
+	"status": "investigating",
+	"current_summary": "Affects an nbn service in the Campbelltown NSW area, reported from 2:40 am AEDT on 11 December 2026. No restoration estimate has been provided yet.\n\nnbn is working hard to resolve an unexpected network issue in your area causing a partial or total loss of connectivity to your nbn service. Using mobile data can help you stay connected if needed.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 1,
+		"service_types": [
+			"NBN - FTTP"
+		],
+		"states": [
+			"NSW"
+		],
+		"suburbs": [
+			"BUNDANOON"
+		],
+		"postcodes": [
+			"2578"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-10T15:40:07.000Z",
+		"detected_at": null,
+		"scheduled_start": null,
+		"scheduled_end": null,
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": null,
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-10T15:40:07.000Z",
+			"content": "Affects an nbn service in the Campbelltown NSW area, reported from 2:40 am AEDT on 11 December 2026. No restoration estimate has been provided yet.\n\nnbn is working hard to resolve an unexpected network issue in your area causing a partial or total loss of connectivity to your nbn service. Using mobile data can help you stay connected if needed.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
