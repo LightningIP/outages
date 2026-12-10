@@ -32,7 +32,7 @@
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
 		"resolved_at": "2026-12-09T15:39:28.322Z",
-		"closed_at": null
+		"closed_at": "2026-12-10T16:05:05.460Z"
 	},
 	"cause": {
 		"reason": "Scheduled upgrade works on the nbn network.",
