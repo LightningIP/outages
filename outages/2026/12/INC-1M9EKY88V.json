@@ -5,7 +5,7 @@
 	"planned": false,
 	"category": "internet",
 	"status": "work_underway",
-	"current_summary": "One Lightning IP internet service in Double Bay, NSW 2028 is affected. The issue was logged on 8 December 2026 at 3:44 PM (Sydney time) and no restoration time has been provided yet.",
+	"current_summary": "One internet service in Double Bay, NSW 2028 is affected. A field technician is estimated to arrive at the site by 2:00 PM on 16 December 2026 (Sydney time).\n\nThe field technician is estimated to arrive to the impacted site by 16/12/2026 by 14:00",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -46,6 +46,13 @@
 		{
 			"update_time": "2026-12-08T04:44:43.000Z",
 			"content": "One Lightning IP internet service in Double Bay, NSW 2028 is affected. The issue was logged on 8 December 2026 at 3:44 PM (Sydney time) and no restoration time has been provided yet.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-10T02:37:08.000Z",
+			"content": "A field technician has been scheduled to attend the affected site, with arrival estimated by 2:00 PM on 16 December 2026 (Sydney time). This is an estimated technician arrival time, not a restoration time.\n\nThe field technician is estimated to arrive to the impacted site by 16/12/2026 by 14:00",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
