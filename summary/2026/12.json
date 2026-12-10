@@ -375,6 +375,21 @@
 		"record_path": "outages/2026/11/MNT-1M79RDW80.json"
 	},
 	{
+		"reference": "INC-1M9GB46KK",
+		"title": "nbn service disruption - Campbelltown NSW",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-10T15:40:07.000Z",
+			"end_date": null
+		},
+		"record_path": "outages/2026/12/INC-1M9GB46KK.json"
+	},
+	{
 		"reference": "MNT-1M6FNFJJG",
 		"title": "Planned maintenance: nbn services in Victoria – fibre cable migration",
 		"planned": true,
