@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "work_underway",
-	"current_summary": "Planned maintenance is now underway at the nbn Point of Interconnect (POI) in Bendigo, Victoria (3BEN). The work started at 11:00 pm on Thursday 10 December 2026 (Melbourne time) and is scheduled to finish by 6:00 am on Friday 11 December 2026. While an upstream provider upgrades a network device, nbn services connected through this POI may be affected for up to 7 hours.",
+	"status": "resolved",
+	"current_summary": "The planned maintenance at the nbn Point of Interconnect (POI) in Bendigo, Victoria (3BEN) is complete. The work finished at 6:00 am on Friday 11 December 2026 (Melbourne time), and nbn services connected through this POI are no longer expected to be affected by this work.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -32,8 +32,8 @@
 		"scheduled_start": "2026-12-10T12:00:00.000Z",
 		"scheduled_end": "2026-12-10T19:00:00.000Z",
 		"estimated_restoration_at": null,
-		"actual_restoration_at": null,
-		"resolved_at": null,
+		"actual_restoration_at": "2026-12-10T19:00:00.000Z",
+		"resolved_at": "2026-12-10T19:00:00.000Z",
 		"closed_at": null
 	},
 	"cause": {
@@ -55,6 +55,13 @@
 		{
 			"update_time": "2026-12-10T12:00:03.411Z",
 			"content": "The planned maintenance at the Bendigo (3BEN) nbn Point of Interconnect started at 11:00 pm on Thursday 10 December 2026 (Melbourne time). nbn services connected through this POI may be affected for up to 7 hours, and the work is scheduled to finish by 6:00 am on Friday 11 December 2026. We will update you when the work is complete.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-10T19:00:00.000Z",
+			"content": "The planned maintenance at the Bendigo (3BEN) nbn Point of Interconnect is complete. The work finished at 6:00 am on Friday 11 December 2026 (Melbourne time). Any nbn services affected during the window should now be working normally. If you still have problems with your service, please contact our support team.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
