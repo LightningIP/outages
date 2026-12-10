@@ -5,7 +5,7 @@
 	"planned": false,
 	"category": "internet",
 	"status": "investigating",
-	"current_summary": "Affects an nbn service in the Campbelltown NSW area, reported from 2:40 am AEDT on 11 December 2026. No restoration estimate has been provided yet.\n\nnbn is working hard to resolve an unexpected network issue in your area causing a partial or total loss of connectivity to your nbn service. Using mobile data can help you stay connected if needed.",
+	"current_summary": "Affects an nbn service in the Campbelltown NSW area. nbn reports service impact between 2:19 am and 2:26 am AEDT on 11 December 2026, and no restoration estimate has been provided.\n\nnbn is investigating an issue on the core network which has caused impact to services between 02:19 and 02:26. Post checks are underway.\n\nnbn is working hard to resolve an unexpected network issue in your area causing a partial or total loss of connectivity to your nbn service. Using mobile data can help you stay connected if needed.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -35,7 +35,7 @@
 		"closed_at": null
 	},
 	"cause": {
-		"reason": null,
+		"reason": "nbn is investigating an issue on its core network.",
 		"detailed": null,
 		"root": null,
 		"weather_related": null,
@@ -46,6 +46,13 @@
 		{
 			"update_time": "2026-12-10T15:40:07.000Z",
 			"content": "Affects an nbn service in the Campbelltown NSW area, reported from 2:40 am AEDT on 11 December 2026. No restoration estimate has been provided yet.\n\nnbn is working hard to resolve an unexpected network issue in your area causing a partial or total loss of connectivity to your nbn service. Using mobile data can help you stay connected if needed.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-10T16:18:49.000Z",
+			"content": "nbn has identified a core network issue as the likely source of the impact, which it reports occurred between 2:19 am and 2:26 am AEDT. nbn is carrying out post checks, and we will update you when there is further progress.\n\nnbn is investigating an issue on the core network which has caused impact to services between 02:19 and 02:26. Post checks are underway.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
