@@ -28,5 +28,20 @@
 			"end_date": "2026-12-08T23:27:56.000Z"
 		},
 		"record_path": "outages/2026/12/INC-1M9BWQ3NV.json"
+	},
+	{
+		"reference": "MNT-1M85MDMEY",
+		"title": "Planned nbn network capacity upgrade – NSW",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-10T13:00:00.000Z",
+			"end_date": "2026-12-10T15:16:45.729Z"
+		},
+		"record_path": "outages/2026/11/MNT-1M85MDMEY.json"
 	}
 ]
