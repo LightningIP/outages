@@ -1,5 +1,35 @@
 [
 	{
+		"reference": "INC-1M9DY0NP9",
+		"title": "Internet service issue - Tocumwal, NSW",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "site",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-09T16:58:46.000Z",
+			"end_date": "2026-12-09T18:38:02.000Z"
+		},
+		"record_path": "outages/2026/12/INC-1M9DY0NP9.json"
+	},
+	{
+		"reference": "MNT-1M85735DS",
+		"title": "Planned maintenance: NBN services connected via the Bendigo (3BEN) POI",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "regional",
+			"service_count": 2
+		},
+		"lifecycle": {
+			"start_date": "2026-12-10T12:00:00.000Z",
+			"end_date": "2026-12-10T19:00:00.000Z"
+		},
+		"record_path": "outages/2026/11/MNT-1M85735DS.json"
+	},
+	{
 		"reference": "INC-1M9BWQ3NV",
 		"title": "Internet service disruption - Jindera, NSW",
 		"planned": false,
