@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "work_underway",
-	"current_summary": "The affected nbn service is in NSW. The maintenance window runs from 12:00 am to 6:00 am on Friday 11 December 2026 (AEDT), with two interruptions of about 10 minutes each, starting around 12:30 am and 1:30 am.\n\nThis deployment is part of a program to improve Fixed Wireless performance. It supports the shift from Long Term Evolution (LTE) to 5G to enable faster speed tiers as demand grows and boosts network resilience with better failover paths, helping reduce outages and avoid capacity issues.\n\nnbn® is completing works to improve the nbn network capacity in your area. This will cause your nbn service to lose connection.\nUsing mobile data where available can help you stay connected while your service is offline. Minimise disruption to your routine by downloading required files and switching to offline work modes.",
+	"status": "resolved",
+	"current_summary": "Affects an nbn Fixed Wireless service in the Bendolba area, NSW. The maintenance window was 12:00 am to 6:00 am on Friday 11 December 2026 (AEDT), with two interruptions of about 10 minutes each from around 12:30 am and 1:30 am.\n\nThis deployment is part of a program to improve Fixed Wireless performance. It supports the shift from Long Term Evolution (LTE) to 5G to enable faster speed tiers as demand grows and boosts network resilience with better failover paths, helping reduce outages and avoid capacity issues.\n\nnbn® is completing works to improve the nbn network capacity in your area. This will cause your nbn service to lose connection.\nUsing mobile data where available can help you stay connected while your service is offline. Minimise disruption to your routine by downloading required files and switching to offline work modes.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -31,7 +31,7 @@
 		"scheduled_end": "2026-12-10T19:00:00.000Z",
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
-		"resolved_at": null,
+		"resolved_at": "2026-12-10T15:16:45.729Z",
 		"closed_at": null
 	},
 	"cause": {
@@ -53,6 +53,13 @@
 		{
 			"update_time": "2026-12-10T13:25:50.874Z",
 			"content": "The planned maintenance has started. The service is expected to lose connection for about 10 minutes from around 12:30 am and again from around 1:30 am, and the works are scheduled to finish by 6:00 am (AEDT).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-10T15:16:45.729Z",
+			"content": "The planned maintenance has been completed as of 2:16 am (AEDT) on Friday 11 December 2026, ahead of the scheduled 6:00 am finish. No further interruptions are expected from this work.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
