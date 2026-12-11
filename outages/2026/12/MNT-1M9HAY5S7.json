@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "work_underway",
-	"current_summary": "Affects nbn services in Double Bay, NSW. Emergency work is under way in a window from 12:18 pm to 6:00 pm AEDT on 11 December 2026, with a temporary loss of connectivity expected from about 12:33 pm for up to 3 hours.\n\nAs part of troubleshooting and restoration work for a current Network Activity Ticket (NAT), techs will be taking a network element offline which will cause temporary service interruption for customers. The tech will be performing troubleshooting which will involve running tests to identify return path noise on the network. This work is being performed to prevent the current issue evolving into a larger network incident. Residential noise restrictions and safety regulations require this work to take place during daylight hours.\n\nnbn® is working hard to resolve a network issue in your area. This emergency work will cause a temporary loss of connectivity to your nbn service.\n\nUsing mobile data where available can help you stay connected if needed. Check the nbn Network Outages website periodically for the latest updates.",
+	"status": "resolved",
+	"current_summary": "Emergency work in Double Bay, NSW was completed at about 3:15 pm AEDT on 11 December 2026. The planned window was 12:18 pm to 6:00 pm AEDT, with an interruption from about 12:33 pm for up to 3 hours.\n\nAs part of troubleshooting and restoration work for a current Network Activity Ticket (NAT), techs will be taking a network element offline which will cause temporary service interruption for customers. The tech will be performing troubleshooting which will involve running tests to identify return path noise on the network. This work is being performed to prevent the current issue evolving into a larger network incident. Residential noise restrictions and safety regulations require this work to take place during daylight hours.\n\nnbn® is working hard to resolve a network issue in your area. This emergency work will cause a temporary loss of connectivity to your nbn service.\n\nUsing mobile data where available can help you stay connected if needed. Check the nbn Network Outages website periodically for the latest updates.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -30,8 +30,8 @@
 		"scheduled_start": "2026-12-11T01:18:00.000Z",
 		"scheduled_end": "2026-12-11T07:00:00.000Z",
 		"estimated_restoration_at": null,
-		"actual_restoration_at": null,
-		"resolved_at": null,
+		"actual_restoration_at": "2026-12-11T04:15:17.733Z",
+		"resolved_at": "2026-12-11T04:15:17.733Z",
 		"closed_at": null
 	},
 	"cause": {
@@ -46,6 +46,13 @@
 		{
 			"update_time": "2026-12-11T01:19:11.734Z",
 			"content": "Affects nbn services in Double Bay, NSW. Emergency work is under way in a window from 12:18 pm to 6:00 pm AEDT on 11 December 2026, with a temporary loss of connectivity expected from about 12:33 pm for up to 3 hours.\n\nAs part of troubleshooting and restoration work for a current Network Activity Ticket (NAT), techs will be taking a network element offline which will cause temporary service interruption for customers. The tech will be performing troubleshooting which will involve running tests to identify return path noise on the network. This work is being performed to prevent the current issue evolving into a larger network incident. Residential noise restrictions and safety regulations require this work to take place during daylight hours.\n\nnbn® is working hard to resolve a network issue in your area. This emergency work will cause a temporary loss of connectivity to your nbn service.\n\nUsing mobile data where available can help you stay connected if needed. Check the nbn Network Outages website periodically for the latest updates.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-11T04:15:17.733Z",
+			"content": "The emergency network work in Double Bay, NSW has been completed as of about 3:15 pm AEDT on 11 December 2026. Services affected by the temporary interruption should now be available.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
