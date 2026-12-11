@@ -1,0 +1,54 @@
+{
+	"reference": "MNT-1M9HAY5S7",
+	"title": "Emergency network maintenance - Double Bay, NSW",
+	"type": "maintenance",
+	"planned": true,
+	"category": "internet",
+	"status": "work_underway",
+	"current_summary": "Affects nbn services in Double Bay, NSW. Emergency work is under way in a window from 12:18 pm to 6:00 pm AEDT on 11 December 2026, with a temporary loss of connectivity expected from about 12:33 pm for up to 3 hours.\n\nAs part of troubleshooting and restoration work for a current Network Activity Ticket (NAT), techs will be taking a network element offline which will cause temporary service interruption for customers. The tech will be performing troubleshooting which will involve running tests to identify return path noise on the network. This work is being performed to prevent the current issue evolving into a larger network incident. Residential noise restrictions and safety regulations require this work to take place during daylight hours.\n\nnbn® is working hard to resolve a network issue in your area. This emergency work will cause a temporary loss of connectivity to your nbn service.\n\nUsing mobile data where available can help you stay connected if needed. Check the nbn Network Outages website periodically for the latest updates.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 1,
+		"service_types": [
+			"NBN - HFC"
+		],
+		"states": [
+			"NSW"
+		],
+		"suburbs": [
+			"DOUBLE BAY"
+		],
+		"postcodes": [
+			"2028"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-10T00:15:07.000Z",
+		"detected_at": null,
+		"scheduled_start": "2026-12-11T01:18:00.000Z",
+		"scheduled_end": "2026-12-11T07:00:00.000Z",
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "Emergency work to troubleshoot and remediate a network issue in the area.",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-11T01:19:11.734Z",
+			"content": "Affects nbn services in Double Bay, NSW. Emergency work is under way in a window from 12:18 pm to 6:00 pm AEDT on 11 December 2026, with a temporary loss of connectivity expected from about 12:33 pm for up to 3 hours.\n\nAs part of troubleshooting and restoration work for a current Network Activity Ticket (NAT), techs will be taking a network element offline which will cause temporary service interruption for customers. The tech will be performing troubleshooting which will involve running tests to identify return path noise on the network. This work is being performed to prevent the current issue evolving into a larger network incident. Residential noise restrictions and safety regulations require this work to take place during daylight hours.\n\nnbn® is working hard to resolve a network issue in your area. This emergency work will cause a temporary loss of connectivity to your nbn service.\n\nUsing mobile data where available can help you stay connected if needed. Check the nbn Network Outages website periodically for the latest updates.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
