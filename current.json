@@ -1,20 +1,5 @@
 [
 	{
-		"reference": "INC-1M9EKY88V",
-		"title": "Internet service disruption – Double Bay NSW 2028",
-		"planned": false,
-		"impact": {
-			"customer": true,
-			"impact_scope": "site",
-			"service_count": 1
-		},
-		"lifecycle": {
-			"start_date": "2026-12-08T04:44:43.000Z",
-			"end_date": null
-		},
-		"record_path": "outages/2026/12/INC-1M9EKY88V.json"
-	},
-	{
 		"reference": "INC-1M96R967X",
 		"title": "Intermittent network device issue affecting Western Australia",
 		"planned": false,
