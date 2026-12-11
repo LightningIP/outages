@@ -4,8 +4,8 @@
 	"type": "incident",
 	"planned": false,
 	"category": "internet",
-	"status": "work_underway",
-	"current_summary": "One internet service in Double Bay, NSW 2028 is affected. The estimated restoration time is 5:30 PM on 11 December 2026 (Sydney time).\n\nA technician is at the site and is working to repair the fault. The connection may drop out while the work is done, and repairs could briefly affect other nearby customers.\n\nThe estimated time of restoration has been updated to 11/12/2026 by 17:30",
+	"status": "resolved",
+	"current_summary": "The internet service fault in Double Bay, NSW 2028 was marked resolved at 3:14 PM on 11 December 2026 (Sydney time).\n\nThe Incident Status has been updated to Closed.\n\nResolution: nbn Network Hardware Replaced",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -30,12 +30,12 @@
 		"scheduled_start": null,
 		"scheduled_end": null,
 		"estimated_restoration_at": "2026-12-11T06:30:00.000Z",
-		"actual_restoration_at": null,
-		"resolved_at": null,
+		"actual_restoration_at": "2026-12-11T04:14:16.000Z",
+		"resolved_at": "2026-12-11T04:14:16.000Z",
 		"closed_at": null
 	},
 	"cause": {
-		"reason": null,
+		"reason": "nbn network hardware replaced",
 		"detailed": null,
 		"root": null,
 		"weather_related": null,
@@ -60,6 +60,13 @@
 		{
 			"update_time": "2026-12-11T01:24:03.000Z",
 			"content": "The field technician has arrived on-site and restoration work has started, earlier than the previously estimated arrival. The estimated restoration time is now 5:30 PM on 11 December 2026 (Sydney time).\n\nA technician is at the site and is working to repair the fault. The connection may drop out while the work is done, and repairs could briefly affect other nearby customers.\n\nThe estimated time of restoration has been updated to 11/12/2026 by 17:30",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-11T04:14:16.000Z",
+			"content": "The fault affecting the internet service in Double Bay, NSW 2028 has been resolved as of 3:14 PM on 11 December 2026 (Sydney time), ahead of the earlier estimate of 5:30 PM. The repair involved replacing faulty network hardware.\n\nThe Incident Status has been updated to Closed.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
