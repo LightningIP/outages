@@ -45,6 +45,21 @@
 		"record_path": "outages/2026/12/MNT-1M9HAY5S7.json"
 	},
 	{
+		"reference": "INC-1M9EKY88V",
+		"title": "Internet service disruption – Double Bay NSW 2028",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "site",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-08T04:44:43.000Z",
+			"end_date": "2026-12-11T04:14:16.000Z"
+		},
+		"record_path": "outages/2026/12/INC-1M9EKY88V.json"
+	},
+	{
 		"reference": "INC-1M9GB46KK",
 		"title": "nbn service disruption - Campbelltown NSW",
 		"planned": false,
