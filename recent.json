@@ -30,21 +30,6 @@
 		"record_path": "outages/2026/11/MNT-1M85735DS.json"
 	},
 	{
-		"reference": "INC-1M9BWQ3NV",
-		"title": "Internet service disruption - Jindera, NSW",
-		"planned": false,
-		"impact": {
-			"customer": true,
-			"impact_scope": "local",
-			"service_count": 3
-		},
-		"lifecycle": {
-			"start_date": "2026-12-08T21:56:44.000Z",
-			"end_date": "2026-12-08T23:27:56.000Z"
-		},
-		"record_path": "outages/2026/12/INC-1M9BWQ3NV.json"
-	},
-	{
 		"reference": "INC-1M9GB46KK",
 		"title": "nbn service disruption - Campbelltown NSW",
 		"planned": false,
