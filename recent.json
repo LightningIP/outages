@@ -28,20 +28,5 @@
 			"end_date": "2026-12-11T04:14:16.000Z"
 		},
 		"record_path": "outages/2026/12/INC-1M9EKY88V.json"
-	},
-	{
-		"reference": "INC-1M9GB46KK",
-		"title": "nbn service disruption - Campbelltown NSW",
-		"planned": false,
-		"impact": {
-			"customer": true,
-			"impact_scope": "local",
-			"service_count": 1
-		},
-		"lifecycle": {
-			"start_date": "2026-12-10T15:40:07.000Z",
-			"end_date": "2026-12-10T16:49:30.000Z"
-		},
-		"record_path": "outages/2026/12/INC-1M9GB46KK.json"
 	}
 ]
