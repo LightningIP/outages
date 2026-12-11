@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "scheduled",
-	"current_summary": "A network provider will carry out planned cable and splice relocation work that may affect NBN services connected through the Ryde, Campsie, Glebe and Miranda points of interconnect in NSW. The work is now scheduled between 11:00 pm on Thursday 21 January 2027 and 7:00 am on Friday 22 January 2027 (AEDT). Services may be interrupted for up to 8 hours during this window.",
+	"status": "cancelled",
+	"current_summary": "The planned cable and splice relocation work that was scheduled for the Ryde, Campsie, Glebe and Miranda areas in NSW, between 11:00 pm on Thursday 21 January 2027 and 7:00 am on Friday 22 January 2027 (AEDT), has been withdrawn and is no longer scheduled. We no longer expect NBN services to be interrupted by this work. If it is rescheduled, we will publish a new notice.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -53,6 +53,13 @@
 		{
 			"update_time": "2026-10-26T07:01:22.815Z",
 			"content": "The planned maintenance has been rescheduled. It will now take place between 11:00 pm on Thursday 21 January 2027 and 7:00 am on Friday 22 January 2027 (AEDT), instead of the previously advised 2 November 2026 window. Affected NBN services may still be interrupted for up to 8 hours during this window. We will share any further updates as they become available.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-11T01:01:48.110Z",
+			"content": "The planned cable and splice relocation work for the Ryde, Campsie, Glebe and Miranda areas, previously scheduled for 11:00 pm Thursday 21 January 2027 to 7:00 am Friday 22 January 2027 (AEDT), has been withdrawn and is no longer scheduled. No service interruption is expected from this work. We will let you know if new maintenance dates are advised.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
