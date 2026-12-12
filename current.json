@@ -1,5 +1,20 @@
 [
 	{
+		"reference": "INC-1M9N57XWT",
+		"title": "nbn service disruption - Thurgoona, NSW",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 0
+		},
+		"lifecycle": {
+			"start_date": "2026-12-12T12:31:14.000Z",
+			"end_date": null
+		},
+		"record_path": "outages/2026/12/INC-1M9N57XWT.json"
+	},
+	{
 		"reference": "INC-1M96R967X",
 		"title": "Intermittent network device issue affecting Western Australia",
 		"planned": false,
