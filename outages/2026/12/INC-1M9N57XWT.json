@@ -5,7 +5,7 @@
 	"planned": false,
 	"category": "internet",
 	"status": "work_underway",
-	"current_summary": "Some nbn services in Thurgoona, NSW 2640 are affected. The technician is expected to arrive on site by 8:30 am AEDT on 13 December 2026, and no restoration estimate has been provided yet.\n\nThe field technician is estimated to arrive to the impacted site by 13/12/2026 by 08:30\n\nnbn is working hard to resolve an unexpected network issue in your area causing a partial or total loss of connectivity to your nbn service. Using mobile data can help you stay connected if needed.",
+	"current_summary": "Some services in Thurgoona, NSW 2640 are affected. A technician is expected on site by 8:30 am AEDT on 13 December 2026, and no restoration estimate has been provided yet.\n\nAn nbn technician is on the way to assess the issue and replace the faulty network equipment, with an estimated arrival time of 08:30 AEDT. Further updates will be shared as the work progresses.\n\nnbn is working hard to resolve an unexpected network issue in your area causing a partial or total loss of connectivity to your nbn service. Using mobile data can help you stay connected if needed.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -27,7 +27,7 @@
 		"closed_at": null
 	},
 	"cause": {
-		"reason": null,
+		"reason": "Faulty network equipment",
 		"detailed": null,
 		"root": null,
 		"weather_related": null,
@@ -52,6 +52,13 @@
 		{
 			"update_time": "2026-12-12T19:29:45.000Z",
 			"content": "A field technician is now expected to arrive at the affected site by 8:30 am AEDT on 13 December 2026. No restoration time has been provided yet.\n\nThe field technician is estimated to arrive to the impacted site by 13/12/2026 by 08:30",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-12T19:52:35.000Z",
+			"content": "A technician is now on the way to the site, with arrival still expected around 8:30 am AEDT on 13 December 2026. The fault has been traced to network equipment that needs replacing, and no restoration time has been provided yet.\n\nAn nbn technician is on the way to assess the issue and replace the faulty network equipment, with an estimated arrival time of 08:30 AEDT. Further updates will be shared as the work progresses.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
