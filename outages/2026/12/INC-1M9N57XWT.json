@@ -4,8 +4,8 @@
 	"type": "incident",
 	"planned": false,
 	"category": "internet",
-	"status": "work_underway",
-	"current_summary": "Some services in Thurgoona, NSW 2640 are affected. Restoration is now estimated by approximately 11:30 am AEDT on 13 December 2026, with a technician expected on site by 8:30 am AEDT.\n\nAn nbn technician is on the way to assess the issue and replace the faulty network equipment, with an estimated arrival time of 08:30 AEDT. Further updates will be shared as the work progresses.\n\nnbn is working hard to resolve an unexpected network issue in your area causing a partial or total loss of connectivity to your nbn service. Affected services are expected to be restored by approximately 13/12/2026 by 11:30. Using mobile data can help you stay connected if needed.",
+	"status": "resolved",
+	"current_summary": "Services in Thurgoona, NSW 2640 were restored at about 8:40 am AEDT on 13 December 2026.\n\nAn nbn technician is on the way to assess the issue and replace the faulty network equipment, with an estimated arrival time of 08:30 AEDT. Further updates will be shared as the work progresses.\n\nResolution: nbn Network Hardware Replaced\n\nServices in your area have been restored following an unexpected network issue. If your service has not reconnected automatically, try restarting your Wi-Fi router and nbn Connection Box (if you have one).",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -22,13 +22,13 @@
 		"scheduled_start": null,
 		"scheduled_end": null,
 		"estimated_restoration_at": "2026-12-13T00:30:00.000Z",
-		"actual_restoration_at": null,
-		"resolved_at": null,
+		"actual_restoration_at": "2026-12-12T21:40:26.000Z",
+		"resolved_at": "2026-12-12T21:40:26.000Z",
 		"closed_at": null
 	},
 	"cause": {
 		"reason": "Faulty network equipment",
-		"detailed": null,
+		"detailed": "Faulty network equipment was replaced.",
 		"root": null,
 		"weather_related": null,
 		"third_party_damage": null,
@@ -66,6 +66,13 @@
 		{
 			"update_time": "2026-12-12T21:17:23.440Z",
 			"content": "A restoration estimate is now available: affected services are expected to be restored by approximately 11:30 am AEDT on 13 December 2026.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-12T21:40:26.000Z",
+			"content": "Services in Thurgoona, NSW 2640 were restored at about 8:40 am AEDT on 13 December 2026 and this incident is now resolved.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
