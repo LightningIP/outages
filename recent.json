@@ -1,20 +1,5 @@
 [
 	{
-		"reference": "MNT-1M85735DS",
-		"title": "Planned maintenance: NBN services connected via the Bendigo (3BEN) POI",
-		"planned": true,
-		"impact": {
-			"customer": true,
-			"impact_scope": "regional",
-			"service_count": 2
-		},
-		"lifecycle": {
-			"start_date": "2026-12-10T12:00:00.000Z",
-			"end_date": "2026-12-10T19:00:00.000Z"
-		},
-		"record_path": "outages/2026/11/MNT-1M85735DS.json"
-	},
-	{
 		"reference": "INC-1M9EKY88V",
 		"title": "Internet service disruption – Double Bay NSW 2028",
 		"planned": false,
