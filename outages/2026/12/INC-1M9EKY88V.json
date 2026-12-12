@@ -32,7 +32,7 @@
 		"estimated_restoration_at": "2026-12-11T06:30:00.000Z",
 		"actual_restoration_at": "2026-12-11T04:14:16.000Z",
 		"resolved_at": "2026-12-11T04:14:16.000Z",
-		"closed_at": null
+		"closed_at": "2026-12-12T05:01:50.804Z"
 	},
 	"cause": {
 		"reason": "nbn network hardware replaced",
