@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "scheduled",
-	"current_summary": "Planned maintenance is scheduled for the nbn Point of Interconnect (POI) in Rockdale, NSW, from 11:00 PM on Sunday 13 December to 7:00 AM on Monday 14 December 2026 (Sydney time). Some nbn services connected through this POI may be affected for up to 8 hours during this window.",
+	"status": "work_underway",
+	"current_summary": "Planned maintenance has started at the nbn Point of Interconnect (POI) in Rockdale, NSW. The work began at 11:00 PM on Sunday 13 December 2026 (Sydney time) and is scheduled to finish by 7:00 AM on Monday 14 December 2026. Some nbn services connected through this POI may be affected for up to 8 hours during this window.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -38,6 +38,13 @@
 		{
 			"update_time": "2026-11-25T05:47:20.505Z",
 			"content": "We have been advised of planned maintenance at the nbn Point of Interconnect (POI) in Rockdale, NSW. A network provider will be temporarily relocating cabling because of the ongoing M16 Tunnel development project.\n\nThe work is scheduled between 11:00 PM on Sunday 13 December and 7:00 AM on Monday 14 December 2026 (Sydney time). nbn services connected through this POI may be affected for up to 8 hours during this window.\n\nWe will share any further information as it becomes available.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-13T12:00:02.889Z",
+			"content": "The planned maintenance at the nbn Point of Interconnect (POI) in Rockdale, NSW has now started, as scheduled. The work is expected to finish by 7:00 AM on Monday 14 December 2026 (Sydney time). Some nbn services connected through this POI may be affected until then. We will share further information as it becomes available.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
