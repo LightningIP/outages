@@ -5,7 +5,7 @@
 	"planned": false,
 	"category": "internet",
 	"status": "resolved",
-	"current_summary": "Services in Thurgoona, NSW 2640 were restored at about 8:40 am AEDT on 13 December 2026.\n\nAn nbn technician is on the way to assess the issue and replace the faulty network equipment, with an estimated arrival time of 08:30 AEDT. Further updates will be shared as the work progresses.\n\nResolution: nbn Network Hardware Replaced\n\nServices in your area have been restored following an unexpected network issue. If your service has not reconnected automatically, try restarting your Wi-Fi router and nbn Connection Box (if you have one).",
+	"current_summary": "Services in Thurgoona, NSW 2640 were restored at about 8:40 am AEDT on 13 December 2026, and the incident is resolved.\n\nAn nbn technician is on the way to assess the issue and replace the faulty network equipment, with an estimated arrival time of 08:30 AEDT. Further updates will be shared as the work progresses.\n\nResolution: nbn Network Hardware Replaced\n\nServices in your area have been restored following an unexpected network issue. If your service has not reconnected automatically, try restarting your Wi-Fi router and nbn Connection Box (if you have one).",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
