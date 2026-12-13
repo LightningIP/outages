@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "scheduled",
-	"current_summary": "Planned maintenance is scheduled for Sunday 13 December 2026, from 11:00 PM to 7:00 AM AEDT (Monday 14 December). An upstream provider will carry out a permanent cable repair. This may affect nbn services connected through the Nunawading, Lilydale, Horsham, Shepparton, Bendigo, Ringwood, Geelong and North Balwyn areas of Victoria. Services may be interrupted for up to 8 hours during this window.",
+	"status": "work_underway",
+	"current_summary": "Planned maintenance has started. An upstream provider is carrying out a permanent cable repair. The work began at 11:00 PM AEDT on Sunday 13 December 2026 and is scheduled to finish by 7:00 AM AEDT on Monday 14 December. nbn services connected through the Nunawading, Lilydale, Horsham, Shepparton, Bendigo, Ringwood, Geelong and North Balwyn areas of Victoria may be interrupted for up to 8 hours during this window.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -58,6 +58,13 @@
 		{
 			"update_time": "2026-11-25T05:57:38.935Z",
 			"content": "We have been advised that an upstream provider will carry out a permanent cable repair on Sunday 13 December 2026. The maintenance window runs from 11:00 PM on Sunday 13 December to 7:00 AM on Monday 14 December (AEDT). This work may affect nbn services connected through the Nunawading, Lilydale, Horsham, Shepparton, Bendigo, Ringwood, Geelong and North Balwyn areas in Victoria. Customers in these areas may experience an interruption of up to 8 hours during the window. We will share any further updates as we receive them.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-13T12:00:02.767Z",
+			"content": "The planned maintenance has started as scheduled, at 11:00 PM AEDT on Sunday 13 December. The upstream provider is carrying out the permanent cable repair. nbn services in the affected Victorian areas may be interrupted at times until the window ends at 7:00 AM AEDT on Monday 14 December. We will confirm once the work is complete.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
