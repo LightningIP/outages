@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "work_underway",
-	"current_summary": "Affects nbn services in Albury, NSW, VIC and other areas. The maintenance window runs from 12:00 am to 6:00 am on 14 December 2026 (AEDT), with a brief interruption of about 10 minutes starting at 12:00 am.\n\nThis deployment will provide an enhanced remote service test capability to support nbn network and service assurance testing. Test and Diagnostics will be unavailable during the planned work. Works are being undertaken overnight to minimise disruption to customers.\n\nnbn® is completing a remote software update on your nbn-branded equipment. This will cause your nbn service to briefly lose connection. \nIf your connection does not come back after the listed outage date and times, try turning your nbn connection box off at the power point, waiting 30 seconds, then switching it on again.",
+	"status": "resolved",
+	"current_summary": "Affects nbn services in Albury, NSW, VIC and other areas. The maintenance window ran from 12:00 am to 6:00 am on 14 December 2026 (AEDT), and the work was completed at 1:35 am (AEDT).\n\nThis deployment will provide an enhanced remote service test capability to support nbn network and service assurance testing. Test and Diagnostics will be unavailable during the planned work. Works are being undertaken overnight to minimise disruption to customers.\n\nnbn® is completing a remote software update on your nbn-branded equipment. This will cause your nbn service to briefly lose connection. \nIf your connection does not come back after the listed outage date and times, try turning your nbn connection box off at the power point, waiting 30 seconds, then switching it on again.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -55,7 +55,7 @@
 		"scheduled_end": "2026-12-13T19:00:00.000Z",
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
-		"resolved_at": null,
+		"resolved_at": "2026-12-13T14:35:48.175Z",
 		"closed_at": null
 	},
 	"cause": {
@@ -77,6 +77,13 @@
 		{
 			"update_time": "2026-12-13T13:11:25.850Z",
 			"content": "The planned maintenance has now started, beginning at 12:00 am on 14 December 2026 (AEDT). The maintenance window is still scheduled to run until 6:00 am.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-13T14:35:48.175Z",
+			"content": "The planned maintenance has been completed, ahead of the 6:00 am scheduled end of the window.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
