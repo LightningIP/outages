@@ -15,21 +15,6 @@
 		"record_path": "outages/2026/12/INC-1M9N57XWT.json"
 	},
 	{
-		"reference": "MNT-1M85W26GW",
-		"title": "nbn network software update – Albury, NSW, VIC and other areas",
-		"planned": true,
-		"impact": {
-			"customer": true,
-			"impact_scope": null,
-			"service_count": 97
-		},
-		"lifecycle": {
-			"start_date": "2026-12-13T13:00:00.000Z",
-			"end_date": "2026-12-13T14:35:48.175Z"
-		},
-		"record_path": "outages/2026/11/MNT-1M85W26GW.json"
-	},
-	{
 		"reference": "INC-1M9TK41WZ",
 		"title": "nbn service disruption - Toowoomba, QLD",
 		"planned": false,
@@ -43,20 +28,5 @@
 			"end_date": "2026-12-14T15:50:43.000Z"
 		},
 		"record_path": "outages/2026/12/INC-1M9TK41WZ.json"
-	},
-	{
-		"reference": "MNT-1M85WBTQX",
-		"title": "nbn network software update - Victoria and other areas",
-		"planned": true,
-		"impact": {
-			"customer": true,
-			"impact_scope": null,
-			"service_count": 2
-		},
-		"lifecycle": {
-			"start_date": "2026-12-14T13:00:00.000Z",
-			"end_date": "2026-12-14T14:52:34.183Z"
-		},
-		"record_path": "outages/2026/11/MNT-1M85WBTQX.json"
 	}
 ]
