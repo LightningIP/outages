@@ -30,6 +30,21 @@
 		"record_path": "outages/2026/11/MNT-1M85W26GW.json"
 	},
 	{
+		"reference": "INC-1M9TK41WZ",
+		"title": "nbn service disruption - Toowoomba, QLD",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-14T15:19:08.000Z",
+			"end_date": "2026-12-14T15:50:43.000Z"
+		},
+		"record_path": "outages/2026/12/INC-1M9TK41WZ.json"
+	},
+	{
 		"reference": "MNT-1M85WBTQX",
 		"title": "nbn network software update - Victoria and other areas",
 		"planned": true,
