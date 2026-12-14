@@ -1,5 +1,20 @@
 [
 	{
+		"reference": "INC-1M9TK41WZ",
+		"title": "nbn service disruption - Toowoomba, QLD",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-14T15:19:08.000Z",
+			"end_date": null
+		},
+		"record_path": "outages/2026/12/INC-1M9TK41WZ.json"
+	},
+	{
 		"reference": "INC-1M96R967X",
 		"title": "Intermittent network device issue affecting Western Australia",
 		"planned": false,
