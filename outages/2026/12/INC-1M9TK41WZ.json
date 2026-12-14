@@ -5,7 +5,7 @@
 	"planned": false,
 	"category": "internet",
 	"status": "resolved",
-	"current_summary": "This affected an nbn service in East Toowoomba, QLD. Service was restored at 2:50 am AEST on 15 December 2026.\n\nResolution: Fault self- cleared - No Action Required by nbn\n\nServices in your area have been restored following an unexpected network issue. If your service has not reconnected automatically, try restarting your Wi-Fi router and nbn Connection Box (if you have one).",
+	"current_summary": "This affected an nbn service in East Toowoomba, QLD. Service was restored at 1:50 am AEST on 15 December 2026.\n\nResolution: Fault self- cleared - No Action Required by nbn\n\nServices in your area have been restored following an unexpected network issue. If your service has not reconnected automatically, try restarting your Wi-Fi router and nbn Connection Box (if you have one).",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -53,6 +53,13 @@
 		{
 			"update_time": "2026-12-14T15:50:43.000Z",
 			"content": "The nbn service in Toowoomba, QLD was restored at 2:50 am AEST on 15 December 2026, and this outage is now resolved.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-14T21:55:27.000Z",
+			"content": "Correction: the nbn service in East Toowoomba, QLD was restored at 1:50 am AEST on 15 December 2026, not 2:50 am as previously stated. The outage remains resolved.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
