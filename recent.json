@@ -15,6 +15,21 @@
 		"record_path": "outages/2026/12/INC-1M9N57XWT.json"
 	},
 	{
+		"reference": "MNT-1M85W26GW",
+		"title": "nbn network software update – Albury, NSW, VIC and other areas",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": null,
+			"service_count": 97
+		},
+		"lifecycle": {
+			"start_date": "2026-12-13T13:00:00.000Z",
+			"end_date": "2026-12-13T14:35:48.175Z"
+		},
+		"record_path": "outages/2026/11/MNT-1M85W26GW.json"
+	},
+	{
 		"reference": "MNT-1M85WBTQX",
 		"title": "nbn network software update - Victoria and other areas",
 		"planned": true,
