@@ -405,6 +405,21 @@
 		"record_path": "outages/2026/11/MNT-1M79RDW80.json"
 	},
 	{
+		"reference": "MNT-1M9SHMDF8",
+		"title": "Planned nbn network upgrade – Elsternwick VIC",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2027-01-13T13:00:00.000Z",
+			"end_date": "2027-01-13T19:00:00.000Z"
+		},
+		"record_path": "outages/2026/12/MNT-1M9SHMDF8.json"
+	},
+	{
 		"reference": "INC-1M9GB46KK",
 		"title": "nbn service disruption - Campbelltown NSW",
 		"planned": false,
