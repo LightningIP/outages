@@ -13,20 +13,5 @@
 			"end_date": "2026-12-12T21:40:26.000Z"
 		},
 		"record_path": "outages/2026/12/INC-1M9N57XWT.json"
-	},
-	{
-		"reference": "MNT-1M9SCPFSS",
-		"title": "Emergency nbn network works - Thurgoona NSW",
-		"planned": true,
-		"impact": {
-			"customer": true,
-			"impact_scope": "local",
-			"service_count": 1
-		},
-		"lifecycle": {
-			"start_date": "2026-12-14T03:00:00.000Z",
-			"end_date": "2026-12-14T05:40:28.840Z"
-		},
-		"record_path": "outages/2026/12/MNT-1M9SCPFSS.json"
 	}
 ]
