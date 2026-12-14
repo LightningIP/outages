@@ -165,21 +165,6 @@
 		"record_path": "outages/2026/11/MNT-1M88R07XQ.json"
 	},
 	{
-		"reference": "MNT-1M85WBTQX",
-		"title": "nbn network software update - Victoria and other areas",
-		"planned": true,
-		"impact": {
-			"customer": true,
-			"impact_scope": null,
-			"service_count": 2
-		},
-		"lifecycle": {
-			"start_date": "2026-12-14T13:00:00.000Z",
-			"end_date": "2026-12-14T19:00:00.000Z"
-		},
-		"record_path": "outages/2026/11/MNT-1M85WBTQX.json"
-	},
-	{
 		"reference": "MNT-1M880BM1V",
 		"title": "West Wodonga VIC – Planned nbn network hardware replacement",
 		"planned": true,
@@ -388,6 +373,21 @@
 			"end_date": "2026-12-10T15:16:45.729Z"
 		},
 		"record_path": "outages/2026/11/MNT-1M85MDMEY.json"
+	},
+	{
+		"reference": "MNT-1M85WBTQX",
+		"title": "nbn network software update - Victoria and other areas",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": null,
+			"service_count": 2
+		},
+		"lifecycle": {
+			"start_date": "2026-12-14T13:00:00.000Z",
+			"end_date": "2026-12-14T19:00:00.000Z"
+		},
+		"record_path": "outages/2026/11/MNT-1M85WBTQX.json"
 	},
 	{
 		"reference": "MNT-1M79RDW80",
