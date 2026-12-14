@@ -4,8 +4,8 @@
 	"type": "incident",
 	"planned": false,
 	"category": "internet",
-	"status": "work_underway",
-	"current_summary": "This affects an nbn service in Toowoomba, QLD. The issue was reported at 1:19 am AEST on 15 December 2026, and no restoration estimate has been provided yet.\n\nnbn is working hard to resolve an unexpected network issue in your area causing a partial or total loss of connectivity to your nbn service. Using mobile data can help you stay connected if needed.",
+	"status": "resolved",
+	"current_summary": "This affected an nbn service in East Toowoomba, QLD. Service was restored at 2:50 am AEST on 15 December 2026.\n\nResolution: Fault self- cleared - No Action Required by nbn\n\nServices in your area have been restored following an unexpected network issue. If your service has not reconnected automatically, try restarting your Wi-Fi router and nbn Connection Box (if you have one).",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -30,8 +30,8 @@
 		"scheduled_start": null,
 		"scheduled_end": null,
 		"estimated_restoration_at": null,
-		"actual_restoration_at": null,
-		"resolved_at": null,
+		"actual_restoration_at": "2026-12-14T15:50:43.000Z",
+		"resolved_at": "2026-12-14T15:50:43.000Z",
 		"closed_at": null
 	},
 	"cause": {
@@ -46,6 +46,13 @@
 		{
 			"update_time": "2026-12-14T15:19:08.000Z",
 			"content": "This affects an nbn service in Toowoomba, QLD. The issue was reported at 1:19 am AEST on 15 December 2026, and no restoration estimate has been provided yet.\n\nnbn is working hard to resolve an unexpected network issue in your area causing a partial or total loss of connectivity to your nbn service. Using mobile data can help you stay connected if needed.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-14T15:50:43.000Z",
+			"content": "The nbn service in Toowoomba, QLD was restored at 2:50 am AEST on 15 December 2026, and this outage is now resolved.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
