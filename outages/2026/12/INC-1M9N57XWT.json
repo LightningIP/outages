@@ -24,7 +24,7 @@
 		"estimated_restoration_at": "2026-12-13T00:30:00.000Z",
 		"actual_restoration_at": "2026-12-12T21:40:26.000Z",
 		"resolved_at": "2026-12-12T21:40:26.000Z",
-		"closed_at": null
+		"closed_at": "2026-12-13T23:01:33.491Z"
 	},
 	"cause": {
 		"reason": "Faulty network equipment",
