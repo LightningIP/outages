@@ -44,7 +44,7 @@
 		"estimated_restoration_at": null,
 		"actual_restoration_at": "2026-12-13T20:00:00.000Z",
 		"resolved_at": "2026-12-13T20:00:00.000Z",
-		"closed_at": null
+		"closed_at": "2026-12-14T21:00:58.081Z"
 	},
 	"cause": {
 		"reason": "Permanent cable repair carried out by an upstream network provider",
