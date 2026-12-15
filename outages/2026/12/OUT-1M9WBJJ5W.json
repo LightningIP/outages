@@ -4,8 +4,8 @@
 	"type": "incident",
 	"planned": false,
 	"category": "internet",
-	"status": "identified",
-	"current_summary": "There is an nbn outage affecting internet for nbn services in the Kallangur and Petrie areas in Queensland. It started on Tuesday 15 December 2026 at 2:58 PM (Sydney time). We know about it and are working with nbn to restore service.",
+	"status": "resolved",
+	"current_summary": "This outage has been resolved.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -27,8 +27,8 @@
 		"scheduled_end": null,
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
-		"resolved_at": null,
-		"closed_at": null
+		"resolved_at": "2026-12-15T21:35:05.245Z",
+		"closed_at": "2026-12-15T21:35:05.245Z"
 	},
 	"cause": {
 		"reason": null,
@@ -49,6 +49,13 @@
 		{
 			"update_time": "2026-12-15T10:00:10.896Z",
 			"content": "The affected area has been clarified as nbn services in the Kallangur and Petrie areas.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-15T21:35:05.453Z",
+			"content": "This outage has been resolved.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"

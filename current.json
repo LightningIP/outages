@@ -13,20 +13,5 @@
 			"end_date": null
 		},
 		"record_path": "outages/2026/12/OUT-1M9W9GPZY.json"
-	},
-	{
-		"reference": "OUT-1M9WBJJ5W",
-		"title": "nbn outage in the Kallangur and Petrie areas",
-		"planned": false,
-		"impact": {
-			"customer": true,
-			"impact_scope": "local",
-			"service_count": 0
-		},
-		"lifecycle": {
-			"start_date": "2026-12-15T03:58:54.007Z",
-			"end_date": null
-		},
-		"record_path": "outages/2026/12/OUT-1M9WBJJ5W.json"
 	}
 ]
