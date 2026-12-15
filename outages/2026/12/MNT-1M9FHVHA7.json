@@ -32,7 +32,7 @@
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
 		"resolved_at": null,
-		"closed_at": null
+		"closed_at": "2026-12-15T03:54:00.000Z"
 	},
 	"cause": {
 		"reason": "Planned nbn network upgrade involving a remote software update and network configuration changes.",
@@ -49,6 +49,13 @@
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-15T03:54:00.000Z",
+			"content": "This notice continues under reference MNT-1M9T4CZN2.",
+			"material_change": true,
+			"author": null,
+			"source": "system"
 		}
 	]
 }

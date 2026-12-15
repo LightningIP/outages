@@ -34,7 +34,7 @@
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
 		"resolved_at": "2026-12-14T14:52:34.183Z",
-		"closed_at": null
+		"closed_at": "2026-12-15T03:54:00.000Z"
 	},
 	"cause": {
 		"reason": "Planned remote software update on nbn-branded equipment to enhance remote service testing capability.",

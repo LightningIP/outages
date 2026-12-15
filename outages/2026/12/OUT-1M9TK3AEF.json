@@ -1,0 +1,55 @@
+{
+	"reference": "OUT-1M9TK3AEF",
+	"title": "nbn outage in East Toowoomba and Toowoomba",
+	"type": "incident",
+	"planned": false,
+	"category": "internet",
+	"status": "resolved",
+	"current_summary": "We know about an nbn outage affecting internet services in East Toowoomba and Toowoomba, Queensland. It started on Tue 15 Dec 2026 at 2:19 AM (Sydney time). We are working with nbn to restore service.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 1,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"QLD"
+		],
+		"suburbs": [
+			"East Toowoomba",
+			"Toowoomba"
+		],
+		"postcodes": [
+			"4350"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-14T15:19:08.000Z",
+		"detected_at": "2026-12-14T15:19:08.000Z",
+		"scheduled_start": null,
+		"scheduled_end": null,
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": "2026-12-15T04:15:05.278Z"
+	},
+	"cause": {
+		"reason": "An unexpected nbn network issue causing a partial or total loss of connectivity.",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-15T03:55:10.826Z",
+			"content": "We have posted a new nbn outage affecting internet services in East Toowoomba and Toowoomba, which started on Tue 15 Dec 2026 at 2:19 AM (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}

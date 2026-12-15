@@ -4,7 +4,7 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "scheduled",
+	"status": "resolved",
 	"current_summary": "Planned maintenance is scheduled for nbn services connected through a number of Victorian locations. It runs from 12:00am to 7:00am AEDT on Thursday 3 December 2026. Some customers may lose their nbn service for up to 7 hours during this window. The interruption may not last the full window, and not every customer in these areas will necessarily be affected. The affected locations are North Balwyn, Ringwood, Geelong, Bendigo, Shepparton, Lilydale, Horsham, Nunawading Depot, St Kilda, Keysborough and Cheltenham.",
 	"impact": {
 		"customer": true,
@@ -56,7 +56,7 @@
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
 		"resolved_at": null,
-		"closed_at": null
+		"closed_at": "2026-12-15T03:54:00.000Z"
 	},
 	"cause": {
 		"reason": "Planned network joint upgrade (fibre cable migration) by a backhaul carrier",

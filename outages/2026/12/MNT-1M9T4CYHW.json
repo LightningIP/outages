@@ -1,0 +1,56 @@
+{
+	"reference": "MNT-1M9T4CYHW",
+	"title": "Planned nbn maintenance in Lovedale, Rothbury and West Belford",
+	"type": "maintenance",
+	"planned": true,
+	"category": "internet",
+	"status": "scheduled",
+	"current_summary": "nbn will carry out planned maintenance in Lovedale, Rothbury and West Belford (NSW). It is scheduled for Thursday 17 December 2026, from 9:00 AM to 5:00 PM Sydney time. nbn internet may be unavailable at times during this window.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 1,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"NSW"
+		],
+		"suburbs": [
+			"Lovedale",
+			"Rothbury",
+			"West Belford"
+		],
+		"postcodes": [
+			"2325"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-16T22:00:00.000Z",
+		"detected_at": null,
+		"scheduled_start": "2026-12-16T22:00:00.000Z",
+		"scheduled_end": "2026-12-17T06:00:00.000Z",
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "Planned nbn network maintenance",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-15T03:55:10.830Z",
+			"content": "We have posted a planned nbn maintenance window for Thursday 17 December 2026, from 9:00 AM to 5:00 PM Sydney time.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}

@@ -32,7 +32,7 @@
 		"estimated_restoration_at": null,
 		"actual_restoration_at": "2026-12-14T05:40:28.840Z",
 		"resolved_at": "2026-12-14T05:40:28.840Z",
-		"closed_at": null
+		"closed_at": "2026-12-15T03:54:00.000Z"
 	},
 	"cause": {
 		"reason": "Emergency work on the nbn network to resolve an unexpected issue in the area.",

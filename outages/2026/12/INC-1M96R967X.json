@@ -4,7 +4,7 @@
 	"type": "incident",
 	"planned": false,
 	"category": "internet",
-	"status": "monitoring",
+	"status": "resolved",
 	"current_summary": "Services affected by the network device issue at an exchange in Western Australia have been restored as of around 12:18 pm AWST on 7 December 2026. The exchange is now running cooler and there are no active alarms. We are continuing to monitor the exchange for any further issues. If you still notice problems with your internet service, please restart your modem and contact support if the problem continues.",
 	"impact": {
 		"customer": true,
@@ -24,7 +24,7 @@
 		"estimated_restoration_at": null,
 		"actual_restoration_at": "2026-12-07T04:18:45.695Z",
 		"resolved_at": null,
-		"closed_at": null
+		"closed_at": "2026-12-15T03:54:00.000Z"
 	},
 	"cause": {
 		"reason": "A confirmed heat-related issue affecting a network device at an exchange in Western Australia.",
