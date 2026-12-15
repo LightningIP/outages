@@ -1,0 +1,54 @@
+{
+	"reference": "OUT-1M9W9GPZY",
+	"title": "nbn outage in Double Bay",
+	"type": "incident",
+	"planned": false,
+	"category": "internet",
+	"status": "identified",
+	"current_summary": "nbn internet is affected in Double Bay, NSW (2028). The outage started on Monday 14 December 2026 at 5:19 PM Sydney time. We know about it and are working with nbn to restore service.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 1,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"NSW"
+		],
+		"suburbs": [
+			"Double Bay"
+		],
+		"postcodes": [
+			"2028"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-14T06:19:39.000Z",
+		"detected_at": "2026-12-14T06:19:39.000Z",
+		"scheduled_start": null,
+		"scheduled_end": null,
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "nbn network fault",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-15T07:30:07.460Z",
+			"content": "We have posted this outage affecting nbn internet in Double Bay, which started on Monday 14 December 2026 at 5:19 PM Sydney time.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
