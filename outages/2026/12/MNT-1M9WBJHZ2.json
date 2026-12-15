@@ -1,15 +1,15 @@
 {
 	"reference": "MNT-1M9WBJHZ2",
-	"title": "Planned nbn maintenance in Pelican Waters and Wavell Heights",
+	"title": "Planned nbn maintenance in the Aspley and Caboolture areas",
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
 	"status": "scheduled",
-	"current_summary": "Planned maintenance on the nbn network will affect nbn internet in Pelican Waters and Wavell Heights. The work is scheduled from 12:00 AM to 8:00 AM on Friday 8 January 2027 (Sydney time). Internet may be unavailable at times during this window.",
+	"current_summary": "This is planned maintenance on the part of nbn's network that serves nbn services in the Aspley and Caboolture areas. It will take place from 12:00 AM to 8:00 AM (Sydney time) on Friday 8 January 2027. Your nbn internet may be unavailable at times during this window.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
-		"impact_scope": "local",
+		"impact_scope": "regional",
 		"service_count": 2,
 		"service_types": [
 			"internet"
@@ -37,7 +37,7 @@
 		"closed_at": null
 	},
 	"cause": {
-		"reason": "Cable relocation or replacement work",
+		"reason": "Cable relocation or replacement work on nbn's network.",
 		"detailed": null,
 		"root": null,
 		"weather_related": null,
@@ -48,6 +48,13 @@
 		{
 			"update_time": "2026-12-15T08:05:08.541Z",
 			"content": "Planned nbn maintenance has been posted for Pelican Waters and Wavell Heights, from 12:00 AM to 8:00 AM on Friday 8 January 2027 (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-15T10:00:10.897Z",
+			"content": "The affected area has been clarified to the nbn services in the Aspley and Caboolture areas.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"

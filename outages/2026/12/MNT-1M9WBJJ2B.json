@@ -1,15 +1,15 @@
 {
 	"reference": "MNT-1M9WBJJ2B",
-	"title": "Planned nbn maintenance in Victoria",
+	"title": "Planned nbn maintenance in the Horsham area",
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
 	"status": "scheduled",
-	"current_summary": "This is planned maintenance on the nbn network. nbn internet may be affected in parts of Victoria between 12:00 AM and 7:00 AM on Wednesday 13 January 2027 (Sydney time).",
+	"current_summary": "nbn is doing planned maintenance on part of its network that serves the Horsham area. nbn internet services in the Horsham area may be affected from 12:00 AM to 7:00 AM on Wednesday 13 January 2027 (Sydney time).",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
-		"impact_scope": "regional",
+		"impact_scope": "local",
 		"service_count": 0,
 		"service_types": [
 			"internet"
@@ -31,7 +31,7 @@
 		"closed_at": null
 	},
 	"cause": {
-		"reason": "Planned cable repair work",
+		"reason": "Planned cable repair by nbn",
 		"detailed": null,
 		"root": null,
 		"weather_related": null,
@@ -42,6 +42,13 @@
 		{
 			"update_time": "2026-12-15T08:05:08.543Z",
 			"content": "Planned nbn maintenance has been posted for Wednesday 13 January 2027, from 12:00 AM to 7:00 AM Sydney time.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-15T10:00:10.898Z",
+			"content": "The affected area has been clarified as nbn services in the Horsham area.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"

@@ -46,11 +46,11 @@
 	},
 	{
 		"reference": "MNT-1M9WBJHZ2",
-		"title": "Planned nbn maintenance in Pelican Waters and Wavell Heights",
+		"title": "Planned nbn maintenance in the Aspley and Caboolture areas",
 		"planned": true,
 		"impact": {
 			"customer": true,
-			"impact_scope": "local",
+			"impact_scope": "regional",
 			"service_count": 2
 		},
 		"lifecycle": {
@@ -91,11 +91,11 @@
 	},
 	{
 		"reference": "MNT-1M9WBJJ2B",
-		"title": "Planned nbn maintenance in Victoria",
+		"title": "Planned nbn maintenance in the Horsham area",
 		"planned": true,
 		"impact": {
 			"customer": true,
-			"impact_scope": "regional",
+			"impact_scope": "local",
 			"service_count": 0
 		},
 		"lifecycle": {
