@@ -1,0 +1,58 @@
+{
+	"reference": "MNT-1M9T4CZ58",
+	"title": "Planned nbn maintenance in Burrumbuttock, Culcairn and Walla Walla",
+	"type": "maintenance",
+	"planned": true,
+	"category": "internet",
+	"status": "scheduled",
+	"current_summary": "This is planned maintenance on the nbn network. It may affect nbn internet in Burrumbuttock, Culcairn and Walla Walla in NSW. Work is planned from 12:30 AM to 12:40 AM on Friday 15 January 2027 (Sydney time).",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 7,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"NSW"
+		],
+		"suburbs": [
+			"Burrumbuttock",
+			"Culcairn",
+			"Walla Walla"
+		],
+		"postcodes": [
+			"2642",
+			"2659",
+			"2660"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2027-01-14T13:30:00.000Z",
+		"detected_at": null,
+		"scheduled_start": "2027-01-14T13:30:00.000Z",
+		"scheduled_end": "2027-01-14T13:40:00.000Z",
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "Planned nbn network upgrade work",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-15T13:30:08.895Z",
+			"content": "We have posted this planned nbn maintenance for Friday 15 January 2027, 12:30 AM to 12:40 AM (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
