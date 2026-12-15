@@ -480,6 +480,21 @@
 		"record_path": "outages/2026/12/OUT-1M9TK3AEF.json"
 	},
 	{
+		"reference": "OUT-1M9WBJJ5W",
+		"title": "nbn outage in Kallangur and Petrie, QLD",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 0
+		},
+		"lifecycle": {
+			"start_date": "2026-12-15T03:58:54.007Z",
+			"end_date": null
+		},
+		"record_path": "outages/2026/12/OUT-1M9WBJJ5W.json"
+	},
+	{
 		"reference": "MNT-1M880BM1V",
 		"title": "West Wodonga VIC – Planned nbn network hardware replacement",
 		"planned": true,

@@ -45,19 +45,19 @@
 		"record_path": "outages/2026/12/MNT-1M9T4CYHW.json"
 	},
 	{
-		"reference": "MNT-1M8ZFXX8F",
-		"title": "Planned maintenance: nbn services in Aspley and Caboolture (QLD)",
+		"reference": "MNT-1M9WBJHZ2",
+		"title": "Planned nbn maintenance in Pelican Waters and Wavell Heights",
 		"planned": true,
 		"impact": {
 			"customer": true,
-			"impact_scope": "regional",
+			"impact_scope": "local",
 			"service_count": 2
 		},
 		"lifecycle": {
 			"start_date": "2027-01-07T13:00:00.000Z",
 			"end_date": "2027-01-07T21:00:00.000Z"
 		},
-		"record_path": "outages/2026/12/MNT-1M8ZFXX8F.json"
+		"record_path": "outages/2026/12/MNT-1M9WBJHZ2.json"
 	},
 	{
 		"reference": "MNT-1M9T4CZN2",
@@ -90,8 +90,8 @@
 		"record_path": "outages/2026/12/MNT-1M9T4D08B.json"
 	},
 	{
-		"reference": "MNT-1M8ZRMKHA",
-		"title": "Planned maintenance: NBN services via the Horsham (VIC) POI",
+		"reference": "MNT-1M9WBJJ2B",
+		"title": "Planned nbn maintenance in Victoria",
 		"planned": true,
 		"impact": {
 			"customer": true,
@@ -102,7 +102,7 @@
 			"start_date": "2027-01-12T13:00:00.000Z",
 			"end_date": "2027-01-12T20:00:00.000Z"
 		},
-		"record_path": "outages/2026/12/MNT-1M8ZRMKHA.json"
+		"record_path": "outages/2026/12/MNT-1M9WBJJ2B.json"
 	},
 	{
 		"reference": "MNT-1M9T4D0R9",

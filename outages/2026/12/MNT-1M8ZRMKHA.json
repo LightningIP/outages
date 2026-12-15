@@ -24,7 +24,7 @@
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
 		"resolved_at": null,
-		"closed_at": null
+		"closed_at": "2026-12-15T08:10:00.000Z"
 	},
 	"cause": {
 		"reason": "Planned cable repair by a network provider",

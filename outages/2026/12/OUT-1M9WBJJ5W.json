@@ -1,0 +1,50 @@
+{
+	"reference": "OUT-1M9WBJJ5W",
+	"title": "nbn outage in Kallangur and Petrie, QLD",
+	"type": "incident",
+	"planned": false,
+	"category": "internet",
+	"status": "identified",
+	"current_summary": "We know about an nbn outage affecting internet services in Kallangur and Petrie, Queensland. It started on Tue 15 Dec 2026 at 2:58 PM (Sydney time). We are working with nbn to restore service.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 0,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"QLD"
+		],
+		"suburbs": [],
+		"postcodes": []
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-15T03:58:54.007Z",
+		"detected_at": "2026-12-15T03:58:54.007Z",
+		"scheduled_start": null,
+		"scheduled_end": null,
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": null,
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-15T08:05:08.540Z",
+			"content": "We have posted this new nbn outage affecting internet services in Kallangur and Petrie, which started on Tue 15 Dec 2026 at 2:58 PM (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}

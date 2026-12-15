@@ -1,0 +1,56 @@
+{
+	"reference": "MNT-1M9WBJHZ2",
+	"title": "Planned nbn maintenance in Pelican Waters and Wavell Heights",
+	"type": "maintenance",
+	"planned": true,
+	"category": "internet",
+	"status": "scheduled",
+	"current_summary": "Planned maintenance on the nbn network will affect nbn internet in Pelican Waters and Wavell Heights. The work is scheduled from 12:00 AM to 8:00 AM on Friday 8 January 2027 (Sydney time). Internet may be unavailable at times during this window.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 2,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"QLD"
+		],
+		"suburbs": [
+			"Pelican Waters",
+			"Wavell Heights"
+		],
+		"postcodes": [
+			"4012",
+			"4551"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2027-01-07T13:00:00.000Z",
+		"detected_at": null,
+		"scheduled_start": "2027-01-07T13:00:00.000Z",
+		"scheduled_end": "2027-01-07T21:00:00.000Z",
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "Cable relocation or replacement work",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-15T08:05:08.541Z",
+			"content": "Planned nbn maintenance has been posted for Pelican Waters and Wavell Heights, from 12:00 AM to 8:00 AM on Friday 8 January 2027 (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}

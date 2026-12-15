@@ -1,0 +1,50 @@
+{
+	"reference": "MNT-1M9WBJJ2B",
+	"title": "Planned nbn maintenance in Victoria",
+	"type": "maintenance",
+	"planned": true,
+	"category": "internet",
+	"status": "scheduled",
+	"current_summary": "This is planned maintenance on the nbn network. nbn internet may be affected in parts of Victoria between 12:00 AM and 7:00 AM on Wednesday 13 January 2027 (Sydney time).",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "regional",
+		"service_count": 0,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"VIC"
+		],
+		"suburbs": [],
+		"postcodes": []
+	},
+	"lifecycle": {
+		"opened_at": "2027-01-12T13:00:00.000Z",
+		"detected_at": null,
+		"scheduled_start": "2027-01-12T13:00:00.000Z",
+		"scheduled_end": "2027-01-12T20:00:00.000Z",
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "Planned cable repair work",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-15T08:05:08.543Z",
+			"content": "Planned nbn maintenance has been posted for Wednesday 13 January 2027, from 12:00 AM to 7:00 AM Sydney time.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}

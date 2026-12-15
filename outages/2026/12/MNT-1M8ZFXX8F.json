@@ -35,7 +35,7 @@
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
 		"resolved_at": null,
-		"closed_at": null
+		"closed_at": "2026-12-15T08:10:00.000Z"
 	},
 	"cause": {
 		"reason": "Planned cable relocation and replacement work by a third party, carried out on a network provider's backhaul infrastructure.",
@@ -52,6 +52,13 @@
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-15T08:10:00.000Z",
+			"content": "This notice continues under reference MNT-1M9WBJHZ2.",
+			"material_change": true,
+			"author": null,
+			"source": "system"
 		}
 	]
 }
