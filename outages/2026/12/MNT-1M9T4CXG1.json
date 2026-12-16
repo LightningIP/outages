@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "in_progress",
-	"current_summary": "nbn is carrying out planned maintenance that affects nbn internet in West Wodonga, Victoria. The work is happening now and is due to finish at 12:00 PM (Sydney time) on Wednesday 16 December 2026. It started at 9:00 AM. Internet may be interrupted during this time.",
+	"status": "completed",
+	"current_summary": "This planned maintenance has finished.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -31,8 +31,8 @@
 		"scheduled_end": "2026-12-16T01:00:00.000Z",
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
-		"resolved_at": null,
-		"closed_at": null
+		"resolved_at": "2026-12-16T03:20:05.353Z",
+		"closed_at": "2026-12-16T03:20:05.353Z"
 	},
 	"cause": {
 		"reason": "Planned maintenance on the nbn network",
@@ -60,6 +60,13 @@
 		{
 			"update_time": "2026-12-16T01:05:09.979Z",
 			"content": "The planned maintenance has started, within the same window as before.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-16T03:20:05.659Z",
+			"content": "This planned maintenance has finished.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
