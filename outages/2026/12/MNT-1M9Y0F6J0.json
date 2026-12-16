@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "completed",
-	"current_summary": "This planned maintenance has finished.",
+	"status": "in_progress",
+	"current_summary": "Planned maintenance is under way on the nbn network in Lovedale. nbn internet services may be affected between 10:26 AM and 11:26 AM today, Wednesday 16 December 2026 (Sydney time).",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -32,11 +32,11 @@
 		"scheduled_end": "2026-12-16T00:26:44.000Z",
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
-		"resolved_at": "2026-12-16T00:30:05.845Z",
-		"closed_at": "2026-12-16T00:30:05.845Z"
+		"resolved_at": null,
+		"closed_at": null
 	},
 	"cause": {
-		"reason": "Planned maintenance on the nbn network",
+		"reason": "Planned network maintenance by nbn",
 		"detailed": null,
 		"root": null,
 		"weather_related": null,
@@ -54,6 +54,13 @@
 		{
 			"update_time": "2026-12-16T00:30:06.025Z",
 			"content": "This planned maintenance has finished.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-16T04:50:10.311Z",
+			"content": "The planned maintenance has now started.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
