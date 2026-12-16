@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "completed",
-	"current_summary": "This planned maintenance has finished.",
+	"status": "in_progress",
+	"current_summary": "nbn is carrying out planned maintenance in Young and Young West, NSW. It started at 12:00 AM and is due to finish by 12:30 AM today, Thursday 17 December 2026 (Sydney time). Your nbn internet may be unavailable during this time.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -32,11 +32,11 @@
 		"scheduled_end": "2026-12-16T13:30:00.000Z",
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
-		"resolved_at": "2026-12-16T13:30:05.231Z",
-		"closed_at": "2026-12-16T13:30:05.231Z"
+		"resolved_at": null,
+		"closed_at": null
 	},
 	"cause": {
-		"reason": "Planned nbn network upgrade work",
+		"reason": "Planned nbn network upgrade",
 		"detailed": null,
 		"root": null,
 		"weather_related": null,
@@ -54,6 +54,13 @@
 		{
 			"update_time": "2026-12-16T13:30:05.400Z",
 			"content": "This planned maintenance has finished.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-16T14:00:10.933Z",
+			"content": "The planned maintenance has now started, with the window unchanged at 12:00 AM to 12:30 AM on Thursday 17 December 2026 (Sydney time).",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
