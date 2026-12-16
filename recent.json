@@ -1,20 +1,5 @@
 [
 	{
-		"reference": "OUT-1M9TK3AEF",
-		"title": "nbn outage in East Toowoomba and Toowoomba",
-		"planned": false,
-		"impact": {
-			"customer": true,
-			"impact_scope": "local",
-			"service_count": 1
-		},
-		"lifecycle": {
-			"start_date": "2026-12-14T15:19:08.000Z",
-			"end_date": "2026-12-15T04:15:05.278Z"
-		},
-		"record_path": "outages/2026/12/OUT-1M9TK3AEF.json"
-	},
-	{
 		"reference": "OUT-1M9WBJJ5W",
 		"title": "nbn outage in the Kallangur and Petrie areas",
 		"planned": false,
