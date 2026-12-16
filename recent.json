@@ -28,5 +28,20 @@
 			"end_date": "2026-12-16T03:20:05.353Z"
 		},
 		"record_path": "outages/2026/12/MNT-1M9T4CXG1.json"
+	},
+	{
+		"reference": "MNT-1M9Y0F6J0",
+		"title": "Planned nbn maintenance in Lovedale",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-15T23:26:44.000Z",
+			"end_date": "2026-12-16T06:40:05.645Z"
+		},
+		"record_path": "outages/2026/12/MNT-1M9Y0F6J0.json"
 	}
 ]
