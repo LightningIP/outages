@@ -13,5 +13,20 @@
 			"end_date": "2026-12-15T21:35:05.245Z"
 		},
 		"record_path": "outages/2026/12/OUT-1M9WBJJ5W.json"
+	},
+	{
+		"reference": "MNT-1M9T4CY1Q",
+		"title": "Planned nbn maintenance in Young and Young West",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 7
+		},
+		"lifecycle": {
+			"start_date": "2026-12-16T13:00:00.000Z",
+			"end_date": "2026-12-16T17:25:04.180Z"
+		},
+		"record_path": "outages/2026/12/MNT-1M9T4CY1Q.json"
 	}
 ]
