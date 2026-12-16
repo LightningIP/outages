@@ -1,0 +1,55 @@
+{
+	"reference": "OUT-1MA0KRFWX",
+	"title": "nbn outage in West Wodonga and Wodonga",
+	"type": "incident",
+	"planned": false,
+	"category": "internet",
+	"status": "identified",
+	"current_summary": "There is an nbn outage affecting internet services in West Wodonga and Wodonga, Victoria. It started on Thu 17 Dec 2026 at 10:34 AM (Sydney time). We know about it and are working with nbn to restore service.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 1,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"VIC"
+		],
+		"suburbs": [
+			"West Wodonga",
+			"Wodonga"
+		],
+		"postcodes": [
+			"3690"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-16T23:34:22.000Z",
+		"detected_at": "2026-12-16T23:34:22.000Z",
+		"scheduled_start": null,
+		"scheduled_end": null,
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "An unexpected nbn network issue",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-16T23:45:07.662Z",
+			"content": "We have posted this outage, which started on Thu 17 Dec 2026 at 10:34 AM Sydney time.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
