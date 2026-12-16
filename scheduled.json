@@ -1,20 +1,5 @@
 [
 	{
-		"reference": "MNT-1M9T4CYHW",
-		"title": "Planned nbn maintenance in Lovedale, Rothbury and West Belford",
-		"planned": true,
-		"impact": {
-			"customer": true,
-			"impact_scope": "local",
-			"service_count": 1
-		},
-		"lifecycle": {
-			"start_date": "2026-12-16T22:00:00.000Z",
-			"end_date": "2026-12-17T06:00:00.000Z"
-		},
-		"record_path": "outages/2026/12/MNT-1M9T4CYHW.json"
-	},
-	{
 		"reference": "MNT-1M9WBJHZ2",
 		"title": "Planned nbn maintenance in the Aspley and Caboolture areas",
 		"planned": true,
