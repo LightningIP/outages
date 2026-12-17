@@ -1,5 +1,20 @@
 [
 	{
+		"reference": "MNT-1M9T4CYHW",
+		"title": "Planned nbn maintenance in Lovedale, Rothbury and West Belford",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-16T22:00:00.000Z",
+			"end_date": "2026-12-17T06:35:08.561Z"
+		},
+		"record_path": "outages/2026/12/MNT-1M9T4CYHW.json"
+	},
+	{
 		"reference": "OUT-1MA0KRFWX",
 		"title": "nbn outage in West Wodonga and Wodonga",
 		"planned": false,

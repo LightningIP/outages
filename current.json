@@ -15,18 +15,18 @@
 		"record_path": "outages/2026/12/OUT-1M9W9GPZY.json"
 	},
 	{
-		"reference": "MNT-1M9T4CYHW",
-		"title": "Planned nbn maintenance in Lovedale, Rothbury and West Belford",
-		"planned": true,
+		"reference": "OUT-1MA1B7ACA",
+		"title": "nbn outage in Lucknow and Spring Hill Town",
+		"planned": false,
 		"impact": {
 			"customer": true,
 			"impact_scope": "local",
 			"service_count": 1
 		},
 		"lifecycle": {
-			"start_date": "2026-12-16T22:00:00.000Z",
-			"end_date": "2026-12-17T06:00:00.000Z"
+			"start_date": "2026-12-17T05:53:58.000Z",
+			"end_date": null
 		},
-		"record_path": "outages/2026/12/MNT-1M9T4CYHW.json"
+		"record_path": "outages/2026/12/OUT-1MA1B7ACA.json"
 	}
 ]
