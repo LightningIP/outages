@@ -610,7 +610,7 @@
 		},
 		"lifecycle": {
 			"start_date": "2026-12-16T22:00:00.000Z",
-			"end_date": "2026-12-17T06:00:04.182Z"
+			"end_date": "2026-12-17T06:00:00.000Z"
 		},
 		"record_path": "outages/2026/12/MNT-1M9T4CYHW.json"
 	},
