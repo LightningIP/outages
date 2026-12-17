@@ -4,8 +4,8 @@
 	"type": "incident",
 	"planned": false,
 	"category": "internet",
-	"status": "identified",
-	"current_summary": "We know about an nbn outage affecting internet services in Lucknow and Spring Hill Town, NSW. It started on Thu 17 Dec 2026 at 4:53 PM (Sydney time). We are working with nbn to restore service.",
+	"status": "resolved",
+	"current_summary": "This outage has been resolved.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -32,8 +32,8 @@
 		"scheduled_end": null,
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
-		"resolved_at": null,
-		"closed_at": null
+		"resolved_at": "2026-12-17T09:40:05.391Z",
+		"closed_at": "2026-12-17T09:40:05.391Z"
 	},
 	"cause": {
 		"reason": "nbn network fault",
@@ -47,6 +47,13 @@
 		{
 			"update_time": "2026-12-17T06:35:08.073Z",
 			"content": "We have posted this nbn outage affecting internet services in Lucknow and Spring Hill Town, which started on Thu 17 Dec 2026 at 4:53 PM (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-17T09:40:05.610Z",
+			"content": "This outage has been resolved.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"

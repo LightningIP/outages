@@ -13,20 +13,5 @@
 			"end_date": null
 		},
 		"record_path": "outages/2026/12/OUT-1M9W9GPZY.json"
-	},
-	{
-		"reference": "OUT-1MA1B7ACA",
-		"title": "nbn outage in Lucknow and Spring Hill Town",
-		"planned": false,
-		"impact": {
-			"customer": true,
-			"impact_scope": "local",
-			"service_count": 1
-		},
-		"lifecycle": {
-			"start_date": "2026-12-17T05:53:58.000Z",
-			"end_date": null
-		},
-		"record_path": "outages/2026/12/OUT-1MA1B7ACA.json"
 	}
 ]
