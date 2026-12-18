@@ -1,20 +1,5 @@
 [
 	{
-		"reference": "OUT-1MA0KRFWX",
-		"title": "nbn outage in West Wodonga and Wodonga",
-		"planned": false,
-		"impact": {
-			"customer": true,
-			"impact_scope": "local",
-			"service_count": 1
-		},
-		"lifecycle": {
-			"start_date": "2026-12-16T23:34:22.000Z",
-			"end_date": "2026-12-17T01:45:04.786Z"
-		},
-		"record_path": "outages/2026/12/OUT-1MA0KRFWX.json"
-	},
-	{
 		"reference": "OUT-1MA1B7ACA",
 		"title": "nbn outage in Lucknow and Spring Hill Town",
 		"planned": false,
