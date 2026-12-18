@@ -13,5 +13,20 @@
 			"end_date": null
 		},
 		"record_path": "outages/2026/12/OUT-1MA4DFX33.json"
+	},
+	{
+		"reference": "OUT-1MA4GXS8K",
+		"title": "nbn outage in Reefton and Temora",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 6
+		},
+		"lifecycle": {
+			"start_date": "2026-12-18T10:19:00.000Z",
+			"end_date": null
+		},
+		"record_path": "outages/2026/12/OUT-1MA4GXS8K.json"
 	}
 ]
