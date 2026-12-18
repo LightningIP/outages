@@ -4,8 +4,8 @@
 	"type": "incident",
 	"planned": false,
 	"category": "internet",
-	"status": "identified",
-	"current_summary": "nbn internet services in Reefton and Temora are affected by an outage that started on Friday 18 December 2026 at 9:19 PM (Sydney time). We know about it and are working with nbn to restore service. The estimated restoration time is Saturday 19 December 2026 at 10:00 AM (Sydney time).",
+	"status": "resolved",
+	"current_summary": "This outage has been resolved.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -32,8 +32,8 @@
 		"scheduled_end": null,
 		"estimated_restoration_at": "2026-12-18T23:00:00.000Z",
 		"actual_restoration_at": null,
-		"resolved_at": null,
-		"closed_at": null
+		"resolved_at": "2026-12-18T20:10:04.387Z",
+		"closed_at": "2026-12-18T20:10:04.387Z"
 	},
 	"cause": {
 		"reason": "A cable cut on the nbn network",
@@ -47,6 +47,13 @@
 		{
 			"update_time": "2026-12-18T12:10:10.379Z",
 			"content": "We have posted this nbn outage affecting Reefton and Temora, with an estimated restoration time of Saturday 19 December 2026 at 10:00 AM (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-18T20:10:04.540Z",
+			"content": "This outage has been resolved.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
