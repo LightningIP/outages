@@ -13,5 +13,20 @@
 			"end_date": "2026-12-17T09:40:05.391Z"
 		},
 		"record_path": "outages/2026/12/OUT-1MA1B7ACA.json"
+	},
+	{
+		"reference": "MNT-1MA3G7C94",
+		"title": "Planned nbn maintenance in Double Bay",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-18T02:53:00.000Z",
+			"end_date": "2026-12-18T04:15:05.107Z"
+		},
+		"record_path": "outages/2026/12/MNT-1MA3G7C94.json"
 	}
 ]
