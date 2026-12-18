@@ -660,6 +660,21 @@
 		"record_path": "outages/2026/12/MNT-1MA3G7C94.json"
 	},
 	{
+		"reference": "OUT-1MA4DFX33",
+		"title": "nbn outage in Reefton and Temora",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 6
+		},
+		"lifecycle": {
+			"start_date": "2026-12-18T10:19:00.000Z",
+			"end_date": null
+		},
+		"record_path": "outages/2026/12/OUT-1MA4DFX33.json"
+	},
+	{
 		"reference": "MNT-1M8ZFXX8F",
 		"title": "Planned maintenance: nbn services in Aspley and Caboolture (QLD)",
 		"planned": true,
