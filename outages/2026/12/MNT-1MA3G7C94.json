@@ -1,0 +1,61 @@
+{
+	"reference": "MNT-1MA3G7C94",
+	"title": "Planned nbn maintenance in Double Bay",
+	"type": "maintenance",
+	"planned": true,
+	"category": "internet",
+	"status": "in_progress",
+	"current_summary": "Planned maintenance by nbn is under way in Double Bay. It runs from 1:53 PM to 4:53 PM on Friday 18 December 2026, Sydney time. nbn internet services in the area may be affected during this window.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 1,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"NSW"
+		],
+		"suburbs": [
+			"Double Bay"
+		],
+		"postcodes": [
+			"2028"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-18T02:53:00.000Z",
+		"detected_at": null,
+		"scheduled_start": "2026-12-18T02:53:00.000Z",
+		"scheduled_end": "2026-12-18T05:53:00.000Z",
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "Planned nbn network maintenance",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-18T02:40:07.609Z",
+			"content": "We have posted this planned maintenance for Double Bay on Friday 18 December 2026, from 1:53 PM to 4:53 PM Sydney time.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-18T02:45:09.806Z",
+			"content": "The planned maintenance has started. The window is unchanged.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}

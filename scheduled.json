@@ -1,5 +1,20 @@
 [
 	{
+		"reference": "MNT-1MA3G7C94",
+		"title": "Planned nbn maintenance in Double Bay",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-18T02:53:00.000Z",
+			"end_date": "2026-12-18T05:53:00.000Z"
+		},
+		"record_path": "outages/2026/12/MNT-1MA3G7C94.json"
+	},
+	{
 		"reference": "MNT-1M9WBJHZ2",
 		"title": "Planned nbn maintenance in the Aspley and Caboolture areas",
 		"planned": true,
