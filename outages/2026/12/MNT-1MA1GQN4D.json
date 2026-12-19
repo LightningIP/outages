@@ -1,0 +1,55 @@
+{
+	"reference": "MNT-1MA1GQN4D",
+	"title": "Planned nbn maintenance in Albany Creek and Wavell Heights",
+	"type": "maintenance",
+	"planned": true,
+	"category": "internet",
+	"status": "scheduled",
+	"current_summary": "This is planned maintenance on the nbn network. It may affect nbn internet in Albany Creek and Wavell Heights, Queensland. The work is planned for 1:00 AM to 3:00 AM on Tuesday 19 January 2027 (Sydney time).",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 1,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"QLD"
+		],
+		"suburbs": [
+			"Albany Creek",
+			"Wavell Heights"
+		],
+		"postcodes": [
+			"4012"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2027-01-18T14:00:00.000Z",
+		"detected_at": null,
+		"scheduled_start": "2027-01-18T14:00:00.000Z",
+		"scheduled_end": "2027-01-18T16:00:00.000Z",
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "Planned nbn network upgrade work",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-19T14:00:07.402Z",
+			"content": "We have posted this planned maintenance notice for nbn services in Albany Creek and Wavell Heights.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
