@@ -1,0 +1,54 @@
+{
+	"reference": "MNT-1MA7M2CSE",
+	"title": "Planned nbn maintenance in Wodonga",
+	"type": "maintenance",
+	"planned": true,
+	"category": "internet",
+	"status": "scheduled",
+	"current_summary": "This is planned maintenance on the nbn network in Wodonga. It may affect nbn internet from 8:05 AM to 8:15 AM (Sydney time) on Monday 21 December 2026. The work is expected to take about 10 minutes.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 1,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"VIC"
+		],
+		"suburbs": [
+			"Wodonga"
+		],
+		"postcodes": [
+			"3690"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-20T21:05:00.000Z",
+		"detected_at": null,
+		"scheduled_start": "2026-12-20T21:05:00.000Z",
+		"scheduled_end": "2026-12-20T21:15:00.000Z",
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "Planned nbn network upgrade work",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-19T17:05:07.514Z",
+			"content": "We have posted this planned maintenance for Wodonga on Monday 21 December 2026, from 8:05 AM to 8:15 AM (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}

@@ -1,5 +1,20 @@
 [
 	{
+		"reference": "MNT-1MA7M2CSE",
+		"title": "Planned nbn maintenance in Wodonga",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-20T21:05:00.000Z",
+			"end_date": "2026-12-20T21:15:00.000Z"
+		},
+		"record_path": "outages/2026/12/MNT-1MA7M2CSE.json"
+	},
+	{
 		"reference": "MNT-1M9WBJHZ2",
 		"title": "Planned nbn maintenance in the Aspley and Caboolture areas",
 		"planned": true,
