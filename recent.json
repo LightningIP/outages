@@ -1,20 +1,5 @@
 [
 	{
-		"reference": "OUT-1M9W9GPZY",
-		"title": "nbn outage in Double Bay",
-		"planned": false,
-		"impact": {
-			"customer": true,
-			"impact_scope": "local",
-			"service_count": 1
-		},
-		"lifecycle": {
-			"start_date": "2026-12-14T06:19:39.000Z",
-			"end_date": "2026-12-18T04:20:00.963Z"
-		},
-		"record_path": "outages/2026/12/OUT-1M9W9GPZY.json"
-	},
-	{
 		"reference": "OUT-1MA4DFX33",
 		"title": "nbn outage in Reefton and Temora",
 		"planned": false,
