@@ -180,6 +180,21 @@
 		"record_path": "outages/2026/12/MNT-1M9T4CZ58.json"
 	},
 	{
+		"reference": "MNT-1MA3FNN6B",
+		"title": "Planned nbn maintenance in Murringo and Young",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 20
+		},
+		"lifecycle": {
+			"start_date": "2027-01-18T13:30:00.000Z",
+			"end_date": "2027-01-18T13:40:00.000Z"
+		},
+		"record_path": "outages/2026/12/MNT-1MA3FNN6B.json"
+	},
+	{
 		"reference": "MNT-1M7S2TTR1",
 		"title": "Planned maintenance: nbn services connected via the Lonsdale Depot POI (South Australia)",
 		"planned": true,

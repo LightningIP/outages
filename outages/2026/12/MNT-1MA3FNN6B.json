@@ -1,0 +1,57 @@
+{
+	"reference": "MNT-1MA3FNN6B",
+	"title": "Planned nbn maintenance in Murringo and Young",
+	"type": "maintenance",
+	"planned": true,
+	"category": "internet",
+	"status": "scheduled",
+	"current_summary": "This is planned maintenance on the nbn network. It may affect nbn internet services in Murringo and Young. The work is planned for Tuesday 19 January 2027, from 12:30 AM to 12:40 AM (Sydney time).",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 20,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"NSW",
+			"VIC"
+		],
+		"suburbs": [
+			"Murringo",
+			"Young"
+		],
+		"postcodes": [
+			"2586",
+			"2594"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2027-01-18T13:30:00.000Z",
+		"detected_at": null,
+		"scheduled_start": "2027-01-18T13:30:00.000Z",
+		"scheduled_end": "2027-01-18T13:40:00.000Z",
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "Planned nbn network upgrade work",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-19T13:30:07.204Z",
+			"content": "We have posted this planned nbn maintenance for Murringo and Young on Tuesday 19 January 2027, from 12:30 AM to 12:40 AM (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
