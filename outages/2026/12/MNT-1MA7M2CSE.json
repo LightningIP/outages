@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "scheduled",
-	"current_summary": "This is planned maintenance on the nbn network in Wodonga. It may affect nbn internet from 8:05 AM to 8:15 AM (Sydney time) on Monday 21 December 2026. The work is expected to take about 10 minutes.",
+	"status": "completed",
+	"current_summary": "This planned maintenance has finished.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -31,8 +31,8 @@
 		"scheduled_end": "2026-12-20T21:15:00.000Z",
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
-		"resolved_at": null,
-		"closed_at": null
+		"resolved_at": "2026-12-20T21:15:05.221Z",
+		"closed_at": "2026-12-20T21:15:05.221Z"
 	},
 	"cause": {
 		"reason": "Planned nbn network upgrade work",
@@ -46,6 +46,13 @@
 		{
 			"update_time": "2026-12-19T17:05:07.514Z",
 			"content": "We have posted this planned maintenance for Wodonga on Monday 21 December 2026, from 8:05 AM to 8:15 AM (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-20T21:15:05.518Z",
+			"content": "This planned maintenance has finished.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
