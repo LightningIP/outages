@@ -4,8 +4,8 @@
 	"type": "incident",
 	"planned": false,
 	"category": "mobile",
-	"status": "identified",
-	"current_summary": "An outage is affecting eSIM services in all states and territories. It started on Sunday 20 December 2026 at 7:27 PM (Sydney time). We know about it and are working with our supplier to restore service.",
+	"status": "resolved",
+	"current_summary": "This outage has been resolved.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -34,8 +34,8 @@
 		"scheduled_end": null,
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
-		"resolved_at": null,
-		"closed_at": null
+		"resolved_at": "2026-12-20T23:35:00.795Z",
+		"closed_at": "2026-12-20T23:35:00.795Z"
 	},
 	"cause": {
 		"reason": null,
@@ -49,6 +49,13 @@
 		{
 			"update_time": "2026-12-20T08:35:10.385Z",
 			"content": "We have posted this new outage affecting eSIM services across Australia, which started on Sunday 20 December 2026 at 7:27 PM (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-20T23:35:00.944Z",
+			"content": "This outage has been resolved.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
