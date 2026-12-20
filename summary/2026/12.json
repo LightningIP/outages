@@ -705,6 +705,21 @@
 		"record_path": "outages/2026/12/OUT-1MA4V7B71.json"
 	},
 	{
+		"reference": "OUT-1MA99CDRN",
+		"title": "eSIM outage across Australia",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "national",
+			"service_count": 0
+		},
+		"lifecycle": {
+			"start_date": "2026-12-20T08:27:13.956Z",
+			"end_date": null
+		},
+		"record_path": "outages/2026/12/OUT-1MA99CDRN.json"
+	},
+	{
 		"reference": "MNT-1MA7M2CSE",
 		"title": "Planned nbn maintenance in Wodonga",
 		"planned": true,
