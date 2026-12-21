@@ -195,6 +195,21 @@
 		"record_path": "outages/2026/12/MNT-1M9WBJJ0M.json"
 	},
 	{
+		"reference": "MNT-1MADF1XF3",
+		"title": "Planned nbn maintenance in Albury, Wodonga and surrounds",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "regional",
+			"service_count": 22
+		},
+		"lifecycle": {
+			"start_date": "2027-01-20T13:00:00.000Z",
+			"end_date": "2027-01-20T13:30:00.000Z"
+		},
+		"record_path": "outages/2026/12/MNT-1MADF1XF3.json"
+	},
+	{
 		"reference": "MNT-1M99WZQJY",
 		"title": "Planned maintenance: nbn services connected via Horsham and Nunawading Depot POIs (VIC)",
 		"planned": true,
