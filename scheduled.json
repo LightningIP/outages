@@ -105,6 +105,21 @@
 		"record_path": "outages/2026/12/MNT-1M9T4CZ58.json"
 	},
 	{
+		"reference": "MNT-1MABK3XJQ",
+		"title": "Planned nbn maintenance in Bethanga, Ebden and Talgarno",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 5
+		},
+		"lifecycle": {
+			"start_date": "2027-01-14T13:30:00.000Z",
+			"end_date": "2027-01-14T14:00:00.000Z"
+		},
+		"record_path": "outages/2026/12/MNT-1MABK3XJQ.json"
+	},
+	{
 		"reference": "MNT-1MAAZ6SJC",
 		"title": "Planned nbn maintenance in Thurgoona, West Wodonga and more",
 		"planned": true,

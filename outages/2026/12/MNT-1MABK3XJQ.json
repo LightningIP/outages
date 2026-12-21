@@ -1,0 +1,56 @@
+{
+	"reference": "MNT-1MABK3XJQ",
+	"title": "Planned nbn maintenance in Bethanga, Ebden and Talgarno",
+	"type": "maintenance",
+	"planned": true,
+	"category": "internet",
+	"status": "scheduled",
+	"current_summary": "Planned maintenance will affect nbn internet in Bethanga, Ebden and Talgarno. The work is scheduled from 12:30 AM to 1:00 AM on Friday 15 January 2027 (Sydney time). Internet may be unavailable during this window.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 5,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"VIC"
+		],
+		"suburbs": [
+			"Bethanga",
+			"Ebden",
+			"Talgarno"
+		],
+		"postcodes": [
+			"3691"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2027-01-14T13:30:00.000Z",
+		"detected_at": null,
+		"scheduled_start": "2027-01-14T13:30:00.000Z",
+		"scheduled_end": "2027-01-14T14:00:00.000Z",
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "Planned nbn network upgrade work",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-21T06:05:07.627Z",
+			"content": "We have posted this planned maintenance, scheduled for 12:30 AM to 1:00 AM on Friday 15 January 2027 (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
