@@ -1,0 +1,68 @@
+{
+	"reference": "MNT-1MADF3DE6",
+	"title": "Planned nbn maintenance in Thurgoona, Rutherglen and nearby",
+	"type": "maintenance",
+	"planned": true,
+	"category": "internet",
+	"status": "scheduled",
+	"current_summary": "This is planned maintenance on the nbn network. Your nbn internet may be affected from 12:00 AM to 6:00 AM (Sydney time) on Friday 22 January 2027. Affected suburbs are Allans Flat, Baranduda, Corryong, Ebden, Kergunyah, Kergunyah South, Rutherglen, Staghorn Flat, Thurgoona and Yackandandah.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "regional",
+		"service_count": 20,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"NSW",
+			"VIC"
+		],
+		"suburbs": [
+			"Allans Flat",
+			"Baranduda",
+			"Corryong",
+			"Ebden",
+			"Kergunyah",
+			"Kergunyah South",
+			"Rutherglen",
+			"Staghorn Flat",
+			"Thurgoona",
+			"Yackandandah"
+		],
+		"postcodes": [
+			"2640",
+			"3685",
+			"3691",
+			"3707",
+			"3749"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2027-01-21T13:00:00.000Z",
+		"detected_at": null,
+		"scheduled_start": "2027-01-21T13:00:00.000Z",
+		"scheduled_end": "2027-01-21T19:00:00.000Z",
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "Planned nbn network upgrade work",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-22T13:00:11.998Z",
+			"content": "Planned maintenance has been posted for Friday 22 January 2027, from 12:00 AM to 6:00 AM Sydney time.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
