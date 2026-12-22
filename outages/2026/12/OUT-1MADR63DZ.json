@@ -1,0 +1,54 @@
+{
+	"reference": "OUT-1MADR63DZ",
+	"title": "nbn outage in Forbes",
+	"type": "incident",
+	"planned": false,
+	"category": "internet",
+	"status": "identified",
+	"current_summary": "We know about an nbn outage affecting internet services in Forbes, NSW. It started on Tuesday 22 December 2026 at 12:35 PM (Sydney time). We are working with nbn to restore service. The estimated restoration time is Wednesday 23 December 2026 at 10:00 AM (Sydney time).",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 1,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"NSW"
+		],
+		"suburbs": [
+			"Forbes"
+		],
+		"postcodes": [
+			"2871"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-22T01:35:00.000Z",
+		"detected_at": "2026-12-22T01:35:00.000Z",
+		"scheduled_start": null,
+		"scheduled_end": null,
+		"estimated_restoration_at": "2026-12-22T23:00:00.000Z",
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": null,
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-22T02:10:08.925Z",
+			"content": "We have posted this nbn outage affecting internet services in Forbes, NSW.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
