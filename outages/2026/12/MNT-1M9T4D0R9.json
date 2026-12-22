@@ -5,7 +5,7 @@
 	"planned": true,
 	"category": "internet",
 	"status": "scheduled",
-	"current_summary": "nbn internet in Elsternwick and Glen Iris, Victoria, may be affected by planned maintenance. The work is planned for 12:00 AM to 2:00 AM on Thursday 14 January 2027 (Sydney time). Internet service may be interrupted during this window.",
+	"current_summary": "This is planned maintenance on nbn services in Elsternwick and Glen Iris. It will take place from 12:00 AM to 6:00 AM on Thursday 14 January 2027 (Sydney time). Your internet may be unavailable at times during this window.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -29,14 +29,14 @@
 		"opened_at": "2027-01-13T13:00:00.000Z",
 		"detected_at": null,
 		"scheduled_start": "2027-01-13T13:00:00.000Z",
-		"scheduled_end": "2027-01-13T15:00:00.000Z",
+		"scheduled_end": "2027-01-13T19:00:00.000Z",
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
 		"resolved_at": null,
 		"closed_at": null
 	},
 	"cause": {
-		"reason": "Planned nbn network upgrade work",
+		"reason": "Planned nbn network upgrade",
 		"detailed": null,
 		"root": null,
 		"weather_related": null,
@@ -47,6 +47,13 @@
 		{
 			"update_time": "2026-12-15T03:55:10.833Z",
 			"content": "Planned nbn maintenance has been posted for Elsternwick and Glen Iris from 12:00 AM to 2:00 AM on Thursday 14 January 2027 (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-22T12:10:22.898Z",
+			"content": "The maintenance window has been extended and now ends at 6:00 AM instead of 2:00 AM.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"

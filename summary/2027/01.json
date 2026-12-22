@@ -55,7 +55,7 @@
 		},
 		"lifecycle": {
 			"start_date": "2027-01-11T13:00:00.000Z",
-			"end_date": "2027-01-11T15:00:00.000Z"
+			"end_date": "2027-01-11T19:00:00.000Z"
 		},
 		"record_path": "outages/2026/12/MNT-1M9T4CZN2.json"
 	},
@@ -145,7 +145,7 @@
 		},
 		"lifecycle": {
 			"start_date": "2027-01-13T13:00:00.000Z",
-			"end_date": "2027-01-13T15:00:00.000Z"
+			"end_date": "2027-01-13T19:00:00.000Z"
 		},
 		"record_path": "outages/2026/12/MNT-1M9T4D0R9.json"
 	},
@@ -174,8 +174,8 @@
 			"service_count": 7
 		},
 		"lifecycle": {
-			"start_date": "2027-01-14T13:30:00.000Z",
-			"end_date": "2027-01-14T13:40:00.000Z"
+			"start_date": "2027-01-14T13:00:00.000Z",
+			"end_date": "2027-01-14T19:00:00.000Z"
 		},
 		"record_path": "outages/2026/12/MNT-1M9T4CZ58.json"
 	},
@@ -190,13 +190,13 @@
 		},
 		"lifecycle": {
 			"start_date": "2027-01-14T13:30:00.000Z",
-			"end_date": "2027-01-14T14:00:00.000Z"
+			"end_date": "2027-01-14T19:00:00.000Z"
 		},
 		"record_path": "outages/2026/12/MNT-1MABK3XJQ.json"
 	},
 	{
 		"reference": "MNT-1MAAZ6SJC",
-		"title": "Planned nbn maintenance in Thurgoona, West Wodonga and more",
+		"title": "Planned nbn maintenance in West Wodonga and nearby areas",
 		"planned": true,
 		"impact": {
 			"customer": true,
@@ -204,8 +204,8 @@
 			"service_count": 35
 		},
 		"lifecycle": {
-			"start_date": "2027-01-17T13:30:00.000Z",
-			"end_date": "2027-01-17T14:40:00.000Z"
+			"start_date": "2027-01-17T13:00:00.000Z",
+			"end_date": "2027-01-17T19:00:00.000Z"
 		},
 		"record_path": "outages/2026/12/MNT-1MAAZ6SJC.json"
 	},
@@ -219,8 +219,8 @@
 			"service_count": 20
 		},
 		"lifecycle": {
-			"start_date": "2027-01-18T13:30:00.000Z",
-			"end_date": "2027-01-18T13:40:00.000Z"
+			"start_date": "2027-01-18T13:00:00.000Z",
+			"end_date": "2027-01-18T19:00:00.000Z"
 		},
 		"record_path": "outages/2026/12/MNT-1MA3FNN6B.json"
 	},
@@ -235,7 +235,7 @@
 		},
 		"lifecycle": {
 			"start_date": "2027-01-18T14:00:00.000Z",
-			"end_date": "2027-01-18T16:00:00.000Z"
+			"end_date": "2027-01-18T20:00:00.000Z"
 		},
 		"record_path": "outages/2026/12/MNT-1MA1GQN4D.json"
 	},
@@ -271,7 +271,7 @@
 	},
 	{
 		"reference": "MNT-1MADF1XF3",
-		"title": "Planned nbn maintenance in Albury, Wodonga and surrounds",
+		"title": "Planned nbn maintenance in Baranduda, Kiewa and nearby suburbs",
 		"planned": true,
 		"impact": {
 			"customer": true,
@@ -280,7 +280,7 @@
 		},
 		"lifecycle": {
 			"start_date": "2027-01-20T13:00:00.000Z",
-			"end_date": "2027-01-20T13:30:00.000Z"
+			"end_date": "2027-01-20T19:00:00.000Z"
 		},
 		"record_path": "outages/2026/12/MNT-1MADF1XF3.json"
 	},

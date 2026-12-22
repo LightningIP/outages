@@ -5,7 +5,7 @@
 	"planned": true,
 	"category": "internet",
 	"status": "scheduled",
-	"current_summary": "This is planned maintenance on the nbn network. It may affect nbn internet in Albany Creek and Wavell Heights, Queensland. The work is planned for 1:00 AM to 3:00 AM on Tuesday 19 January 2027 (Sydney time).",
+	"current_summary": "Planned maintenance on the nbn network will affect nbn internet in Albany Creek and Wavell Heights. The work is scheduled from 1:00 AM to 7:00 AM on Tuesday 19 January 2027 (Sydney time). Your internet may be interrupted during this time.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -29,14 +29,14 @@
 		"opened_at": "2027-01-18T14:00:00.000Z",
 		"detected_at": null,
 		"scheduled_start": "2027-01-18T14:00:00.000Z",
-		"scheduled_end": "2027-01-18T16:00:00.000Z",
+		"scheduled_end": "2027-01-18T20:00:00.000Z",
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
 		"resolved_at": null,
 		"closed_at": null
 	},
 	"cause": {
-		"reason": "Planned nbn network upgrade work",
+		"reason": "Planned nbn network upgrade",
 		"detailed": null,
 		"root": null,
 		"weather_related": null,
@@ -47,6 +47,13 @@
 		{
 			"update_time": "2026-12-19T14:00:07.402Z",
 			"content": "We have posted this planned maintenance notice for nbn services in Albany Creek and Wavell Heights.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-22T12:10:22.903Z",
+			"content": "The maintenance window now ends at 7:00 AM (Sydney time) instead of 3:00 AM, and the start time is unchanged.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"

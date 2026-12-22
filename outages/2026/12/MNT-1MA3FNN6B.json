@@ -5,7 +5,7 @@
 	"planned": true,
 	"category": "internet",
 	"status": "scheduled",
-	"current_summary": "This is planned maintenance on the nbn network. It may affect nbn internet services in Murringo and Young. The work is planned for Tuesday 19 January 2027, from 12:30 AM to 12:40 AM (Sydney time).",
+	"current_summary": "This is planned maintenance on the nbn network. It affects nbn internet in Murringo and Young. The work is planned from 12:00 AM to 6:00 AM on Tuesday 19 January 2027 (Sydney time). Your internet may be interrupted during this time.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -28,17 +28,17 @@
 		]
 	},
 	"lifecycle": {
-		"opened_at": "2027-01-18T13:30:00.000Z",
+		"opened_at": "2027-01-18T13:00:00.000Z",
 		"detected_at": null,
-		"scheduled_start": "2027-01-18T13:30:00.000Z",
-		"scheduled_end": "2027-01-18T13:40:00.000Z",
+		"scheduled_start": "2027-01-18T13:00:00.000Z",
+		"scheduled_end": "2027-01-18T19:00:00.000Z",
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
 		"resolved_at": null,
 		"closed_at": null
 	},
 	"cause": {
-		"reason": "Planned nbn network upgrade work",
+		"reason": "Planned nbn network upgrade",
 		"detailed": null,
 		"root": null,
 		"weather_related": null,
@@ -49,6 +49,13 @@
 		{
 			"update_time": "2026-12-19T13:30:07.204Z",
 			"content": "We have posted this planned nbn maintenance for Murringo and Young on Tuesday 19 January 2027, from 12:30 AM to 12:40 AM (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-22T12:10:22.902Z",
+			"content": "The maintenance window has changed to 12:00 AM to 6:00 AM on Tuesday 19 January 2027 (Sydney time).",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
