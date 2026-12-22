@@ -1,0 +1,54 @@
+{
+	"reference": "OUT-1MAEPYFQ9",
+	"title": "nbn outage in Wangaratta",
+	"type": "incident",
+	"planned": false,
+	"category": "internet",
+	"status": "identified",
+	"current_summary": "We know about an nbn outage affecting internet services in Wangaratta. It started on Tuesday 22 December 2026 at 9:58 PM (Sydney time). We are working with nbn to restore service. An end time has not been given yet.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 1,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"VIC"
+		],
+		"suburbs": [
+			"Wangaratta"
+		],
+		"postcodes": [
+			"3677"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-22T10:58:41.000Z",
+		"detected_at": "2026-12-22T10:58:41.000Z",
+		"scheduled_start": null,
+		"scheduled_end": null,
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "An unexpected nbn network issue",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-22T11:10:06.520Z",
+			"content": "We have posted a new nbn outage affecting internet services in Wangaratta, which started on Tuesday 22 December 2026 at 9:58 PM (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
