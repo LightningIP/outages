@@ -24,7 +24,7 @@
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
 		"resolved_at": null,
-		"closed_at": null
+		"closed_at": "2026-12-23T05:47:00.000Z"
 	},
 	"cause": {
 		"reason": "Planned fibre cable cutover activities carried out by a network provider.",
