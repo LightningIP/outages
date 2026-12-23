@@ -1,35 +1,5 @@
 [
 	{
-		"reference": "OUT-1MADR63DZ",
-		"title": "nbn outage in Forbes",
-		"planned": false,
-		"impact": {
-			"customer": true,
-			"impact_scope": "local",
-			"service_count": 1
-		},
-		"lifecycle": {
-			"start_date": "2026-12-22T01:35:00.000Z",
-			"end_date": "2026-12-22T03:10:04.132Z"
-		},
-		"record_path": "outages/2026/12/OUT-1MADR63DZ.json"
-	},
-	{
-		"reference": "OUT-1MADR63C5",
-		"title": "nbn outage in Forbes",
-		"planned": false,
-		"impact": {
-			"customer": true,
-			"impact_scope": "local",
-			"service_count": 1
-		},
-		"lifecycle": {
-			"start_date": "2026-12-22T01:37:00.000Z",
-			"end_date": "2026-12-22T03:10:04.145Z"
-		},
-		"record_path": "outages/2026/12/OUT-1MADR63C5.json"
-	},
-	{
 		"reference": "OUT-1MAEPYFQ9",
 		"title": "nbn outage in Wangaratta",
 		"planned": false,
