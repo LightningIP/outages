@@ -1,1 +1,17 @@
-[]
+[
+	{
+		"reference": "OUT-1MAJVXSK5",
+		"title": "nbn outage in Camberwell and Glen Iris",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-23T05:29:51.000Z",
+			"end_date": null
+		},
+		"record_path": "outages/2026/12/OUT-1MAJVXSK5.json"
+	}
+]

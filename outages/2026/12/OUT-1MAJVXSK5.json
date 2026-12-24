@@ -1,0 +1,55 @@
+{
+	"reference": "OUT-1MAJVXSK5",
+	"title": "nbn outage in Camberwell and Glen Iris",
+	"type": "incident",
+	"planned": false,
+	"category": "internet",
+	"status": "identified",
+	"current_summary": "nbn internet in Camberwell and Glen Iris is affected by an outage that started at 4:29 PM (Sydney time) on Wednesday 23 December 2026. We know about it and are working with nbn to restore service.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 1,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"VIC"
+		],
+		"suburbs": [
+			"Camberwell",
+			"Glen Iris"
+		],
+		"postcodes": [
+			"3146"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-23T05:29:51.000Z",
+		"detected_at": "2026-12-23T05:29:51.000Z",
+		"scheduled_start": null,
+		"scheduled_end": null,
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "A fault on the nbn network",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-24T01:55:08.866Z",
+			"content": "We have posted an nbn outage affecting Camberwell and Glen Iris, which started at 4:29 PM (Sydney time) on Wednesday 23 December 2026.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}
