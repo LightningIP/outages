@@ -13,20 +13,5 @@
 			"end_date": null
 		},
 		"record_path": "outages/2026/12/OUT-1MAJVXSK5.json"
-	},
-	{
-		"reference": "OUT-1MAN5BJ3T",
-		"title": "nbn outage in Deakin and Fisher",
-		"planned": false,
-		"impact": {
-			"customer": true,
-			"impact_scope": "local",
-			"service_count": 1
-		},
-		"lifecycle": {
-			"start_date": "2026-12-24T23:05:27.000Z",
-			"end_date": null
-		},
-		"record_path": "outages/2026/12/OUT-1MAN5BJ3T.json"
 	}
 ]

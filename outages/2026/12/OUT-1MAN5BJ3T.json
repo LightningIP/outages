@@ -4,8 +4,8 @@
 	"type": "incident",
 	"planned": false,
 	"category": "internet",
-	"status": "identified",
-	"current_summary": "Some nbn internet services in Deakin and Fisher may have partial or no connection since 10:05 AM (Sydney time) on Friday 25 December. We know about the problem and are working with nbn to restore service.",
+	"status": "resolved",
+	"current_summary": "This outage has been resolved.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -32,8 +32,8 @@
 		"scheduled_end": null,
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
-		"resolved_at": null,
-		"closed_at": null
+		"resolved_at": "2026-12-25T01:30:06.753Z",
+		"closed_at": "2026-12-25T01:30:06.753Z"
 	},
 	"cause": {
 		"reason": "An unexpected network issue.",
@@ -47,6 +47,13 @@
 		{
 			"update_time": "2026-12-24T23:15:09.554Z",
 			"content": "We have posted an outage affecting nbn internet in Deakin and Fisher, which started at 10:05 AM (Sydney time) on Friday 25 December.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-25T01:30:07.017Z",
+			"content": "This outage has been resolved.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
