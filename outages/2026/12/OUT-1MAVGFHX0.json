@@ -1,0 +1,54 @@
+{
+	"reference": "OUT-1MAVGFHX0",
+	"title": "nbn outage in Southport",
+	"type": "incident",
+	"planned": false,
+	"category": "internet",
+	"status": "identified",
+	"current_summary": "We know about an nbn internet outage in Southport that started on Sunday 27 December 2026 at 9:07 PM Sydney time. You may have no connection, or it may only be partly working. We are working with nbn to restore service.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 1,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"QLD"
+		],
+		"suburbs": [
+			"Southport"
+		],
+		"postcodes": [
+			"4215"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2026-12-27T10:07:26.000Z",
+		"detected_at": "2026-12-27T10:07:26.000Z",
+		"scheduled_start": null,
+		"scheduled_end": null,
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "An unexpected network issue",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-27T10:25:09.408Z",
+			"content": "We have posted an nbn internet outage affecting Southport.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}

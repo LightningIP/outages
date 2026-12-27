@@ -13,5 +13,20 @@
 			"end_date": null
 		},
 		"record_path": "outages/2026/12/OUT-1MAJVXSK5.json"
+	},
+	{
+		"reference": "OUT-1MAVGFHX0",
+		"title": "nbn outage in Southport",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2026-12-27T10:07:26.000Z",
+			"end_date": null
+		},
+		"record_path": "outages/2026/12/OUT-1MAVGFHX0.json"
 	}
 ]
