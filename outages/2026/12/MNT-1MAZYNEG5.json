@@ -1,0 +1,50 @@
+{
+	"reference": "MNT-1MAZYNEG5",
+	"title": "Planned nbn maintenance in the Ryde and Dalley areas",
+	"type": "maintenance",
+	"planned": true,
+	"category": "internet",
+	"status": "scheduled",
+	"current_summary": "nbn has planned maintenance for nbn internet services in the Ryde and Dalley areas. The work window is Thursday 28 January 2027, 12:00 am (midnight) to 7:00 am, Sydney time. Your internet may be interrupted during this time.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "regional",
+		"service_count": 0,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"NSW"
+		],
+		"suburbs": [],
+		"postcodes": []
+	},
+	"lifecycle": {
+		"opened_at": "2027-01-27T13:00:00.000Z",
+		"detected_at": null,
+		"scheduled_start": "2027-01-27T13:00:00.000Z",
+		"scheduled_end": "2027-01-27T20:00:00.000Z",
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "Planned work to move fibre cables.",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2026-12-29T03:50:08.432Z",
+			"content": "We have posted planned nbn maintenance for the Ryde and Dalley areas on Thursday 28 January 2027, from 12:00 am to 7:00 am, Sydney time.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}

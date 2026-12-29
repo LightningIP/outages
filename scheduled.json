@@ -210,6 +210,21 @@
 		"record_path": "outages/2026/12/MNT-1MADF3DE6.json"
 	},
 	{
+		"reference": "MNT-1MAZYNEG5",
+		"title": "Planned nbn maintenance in the Ryde and Dalley areas",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "regional",
+			"service_count": 0
+		},
+		"lifecycle": {
+			"start_date": "2027-01-27T13:00:00.000Z",
+			"end_date": "2027-01-27T20:00:00.000Z"
+		},
+		"record_path": "outages/2026/12/MNT-1MAZYNEG5.json"
+	},
+	{
 		"reference": "MNT-1M9W1F3P8",
 		"title": "Planned nbn maintenance in Eden Hills and St Marys",
 		"planned": true,
