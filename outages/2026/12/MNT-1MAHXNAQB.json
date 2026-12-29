@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "completed",
-	"current_summary": "This planned maintenance has finished.",
+	"status": "cancelled",
+	"current_summary": "This planned maintenance has been cancelled and is no longer going ahead.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -31,7 +31,7 @@
 		"scheduled_end": "2026-12-30T01:00:00.000Z",
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
-		"resolved_at": "2026-12-29T00:25:05.521Z",
+		"resolved_at": null,
 		"closed_at": "2026-12-29T00:25:05.521Z"
 	},
 	"cause": {
@@ -52,7 +52,7 @@
 		},
 		{
 			"update_time": "2026-12-29T00:25:05.696Z",
-			"content": "This planned maintenance has finished.",
+			"content": "This planned maintenance has been cancelled and is no longer going ahead.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
