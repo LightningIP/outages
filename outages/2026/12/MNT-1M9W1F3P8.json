@@ -5,7 +5,7 @@
 	"planned": true,
 	"category": "internet",
 	"status": "scheduled",
-	"current_summary": "nbn has planned maintenance for nbn internet in Eden Hills and St Marys on Thursday 28 January 2027, from 12:30 am to 6:30 am (Sydney time). Your internet service may be affected during this window.",
+	"current_summary": "nbn has planned maintenance affecting nbn internet in Eden Hills and St Marys, from 12:30 am to 6:30 am on Thursday 28 January 2027 (Sydney time). nbn expects services to drop from 1:00 am to 1:30 am (Sydney time), for about 30 minutes. The work can take longer than expected, so services could drop at any time between 12:30 am and 6:30 am. Please plan for the full window.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -47,6 +47,13 @@
 		{
 			"update_time": "2026-12-28T13:30:10.213Z",
 			"content": "We have posted planned nbn maintenance for Eden Hills and St Marys on Thursday 28 January 2027, from 12:30 am to 6:30 am (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-29T08:05:18.914Z",
+			"content": "This notice now also shows when nbn expects interruptions. nbn's maintenance window hasn't changed.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"

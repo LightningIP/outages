@@ -186,7 +186,7 @@
 		"impact": {
 			"customer": true,
 			"impact_scope": "local",
-			"service_count": 5
+			"service_count": 4
 		},
 		"lifecycle": {
 			"start_date": "2027-01-14T13:30:00.000Z",
@@ -196,7 +196,7 @@
 	},
 	{
 		"reference": "MNT-1MAAZ6SJC",
-		"title": "Planned nbn maintenance in West Wodonga and nearby areas",
+		"title": "Planned nbn maintenance in southern NSW and north-east Victoria",
 		"planned": true,
 		"impact": {
 			"customer": true,
@@ -271,12 +271,12 @@
 	},
 	{
 		"reference": "MNT-1MADF1XF3",
-		"title": "Planned nbn maintenance in Baranduda, Kiewa and nearby suburbs",
+		"title": "Planned nbn maintenance in East Albury and nearby areas",
 		"planned": true,
 		"impact": {
 			"customer": true,
-			"impact_scope": "regional",
-			"service_count": 22
+			"impact_scope": "local",
+			"service_count": 21
 		},
 		"lifecycle": {
 			"start_date": "2027-01-20T13:00:00.000Z",
@@ -301,7 +301,7 @@
 	},
 	{
 		"reference": "MNT-1MADF3DE6",
-		"title": "Planned nbn maintenance in Thurgoona, Rutherglen and nearby",
+		"title": "Planned nbn maintenance in parts of NSW and Victoria",
 		"planned": true,
 		"impact": {
 			"customer": true,

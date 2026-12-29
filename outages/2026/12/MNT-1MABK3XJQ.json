@@ -5,12 +5,12 @@
 	"planned": true,
 	"category": "internet",
 	"status": "scheduled",
-	"current_summary": "nbn is doing planned maintenance in Bethanga, Ebden and Talgarno. It will run from 12:30 AM to 6:00 AM on Friday 15 January 2027 (Sydney time). nbn internet services in these suburbs may be interrupted during this time.",
+	"current_summary": "nbn has planned maintenance affecting nbn internet in Bethanga, Ebden and Talgarno on Friday 15 January 2027, from 12:30 am to 6:00 am (Sydney time). nbn expects services to drop between 12:30 am and 1:00 am, for about 30 minutes. The work can take longer than expected, so services could drop at any time from 12:30 am to 6:00 am. Please plan for the full window.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
 		"impact_scope": "local",
-		"service_count": 5,
+		"service_count": 4,
 		"service_types": [
 			"internet"
 		],
@@ -37,7 +37,7 @@
 		"closed_at": null
 	},
 	"cause": {
-		"reason": "Planned nbn network upgrade work",
+		"reason": "Planned nbn network upgrade",
 		"detailed": null,
 		"root": null,
 		"weather_related": null,
@@ -55,6 +55,13 @@
 		{
 			"update_time": "2026-12-22T12:10:22.900Z",
 			"content": "The planned maintenance window now ends at 6:00 AM instead of 1:00 AM on Friday 15 January 2027 (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-29T08:05:18.823Z",
+			"content": "This notice now also shows when nbn expects interruptions. nbn's maintenance window hasn't changed.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"

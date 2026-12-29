@@ -5,7 +5,7 @@
 	"planned": true,
 	"category": "internet",
 	"status": "scheduled",
-	"current_summary": "nbn is doing planned maintenance in Ashfield and Campsie. It will run from 12:00 AM to 6:00 AM on Tuesday 12 January 2027 (Sydney time). nbn internet services in these suburbs may be affected during this window.",
+	"current_summary": "nbn has planned maintenance affecting nbn internet in Ashfield and Campsie on Tuesday 12 January 2027, from 12:00 am to 6:00 am Sydney time. nbn expects services to drop between 12:00 am and 2:00 am, for about 2 hours. The work can take longer than expected, so services could drop at any time from 12:00 am to 6:00 am. Please plan for the whole window.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -36,7 +36,7 @@
 		"closed_at": null
 	},
 	"cause": {
-		"reason": "Planned network upgrade by nbn",
+		"reason": "Planned nbn network upgrade",
 		"detailed": null,
 		"root": null,
 		"weather_related": null,
@@ -54,6 +54,13 @@
 		{
 			"update_time": "2026-12-22T12:10:22.896Z",
 			"content": "The maintenance window now ends at 6:00 AM instead of 2:00 AM, with the same 12:00 AM start on Tuesday 12 January 2027 (Sydney time).",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-29T08:05:18.818Z",
+			"content": "This notice now also shows when nbn expects interruptions. nbn's maintenance window hasn't changed.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
