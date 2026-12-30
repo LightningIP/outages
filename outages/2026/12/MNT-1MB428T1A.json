@@ -4,8 +4,8 @@
 	"type": "maintenance",
 	"planned": true,
 	"category": "internet",
-	"status": "in_progress",
-	"current_summary": "nbn is doing planned maintenance that affects nbn internet in Leneva, West Wodonga and Wodonga, VIC. The maintenance window is Thursday 31 December 2026, 5:15 am to 6:00 am (Sydney time).",
+	"status": "completed",
+	"current_summary": "This planned maintenance has finished.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -34,8 +34,8 @@
 		"scheduled_end": "2026-12-30T19:00:00.000Z",
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
-		"resolved_at": null,
-		"closed_at": null
+		"resolved_at": "2026-12-30T19:10:06.902Z",
+		"closed_at": "2026-12-30T19:10:06.902Z"
 	},
 	"cause": {
 		"reason": "Planned nbn network maintenance",
@@ -56,6 +56,13 @@
 		{
 			"update_time": "2026-12-30T18:25:08.576Z",
 			"content": "The planned maintenance work is now under way.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2026-12-30T19:10:06.902Z",
+			"content": "This planned maintenance has finished.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"

@@ -13,20 +13,5 @@
 			"end_date": null
 		},
 		"record_path": "outages/2026/12/OUT-1MAJVXSK5.json"
-	},
-	{
-		"reference": "MNT-1MB428T1A",
-		"title": "Planned nbn maintenance in the Wodonga area",
-		"planned": true,
-		"impact": {
-			"customer": true,
-			"impact_scope": "local",
-			"service_count": 2
-		},
-		"lifecycle": {
-			"start_date": "2026-12-30T18:15:00.000Z",
-			"end_date": "2026-12-30T19:00:00.000Z"
-		},
-		"record_path": "outages/2026/12/MNT-1MB428T1A.json"
 	}
 ]
