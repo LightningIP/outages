@@ -36,7 +36,7 @@
 		"estimated_restoration_at": null,
 		"actual_restoration_at": null,
 		"resolved_at": null,
-		"closed_at": null
+		"closed_at": "2027-01-01T08:40:44.000Z"
 	},
 	"cause": {
 		"reason": "Planned nbn works to improve network capacity in the area.",
@@ -53,6 +53,13 @@
 			"material_change": true,
 			"author": null,
 			"source": "vendor"
+		},
+		{
+			"update_time": "2027-01-01T08:40:44.000Z",
+			"content": "This notice continues under reference MNT-1M9T4CZ58.",
+			"material_change": true,
+			"author": null,
+			"source": "system"
 		}
 	]
 }
