@@ -43,5 +43,20 @@
 			"end_date": "2027-01-02T05:10:05.989Z"
 		},
 		"record_path": "outages/2027/01/OUT-1MB8WSHT7.json"
+	},
+	{
+		"reference": "OUT-1MBAKQEH8",
+		"title": "nbn outage in Alphington",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2027-01-02T06:01:00.000Z",
+			"end_date": "2027-01-02T10:10:04.001Z"
+		},
+		"record_path": "outages/2027/01/OUT-1MBAKQEH8.json"
 	}
 ]
