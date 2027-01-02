@@ -10,7 +10,7 @@
 		},
 		"lifecycle": {
 			"start_date": "2027-01-01T14:43:00.000Z",
-			"end_date": null
+			"end_date": "2027-01-02T05:10:05.988Z"
 		},
 		"record_path": "outages/2027/01/OUT-1MB8WSHRP.json"
 	},
@@ -25,7 +25,7 @@
 		},
 		"lifecycle": {
 			"start_date": "2027-01-01T14:45:00.000Z",
-			"end_date": null
+			"end_date": "2027-01-02T05:10:05.985Z"
 		},
 		"record_path": "outages/2027/01/OUT-1MB8WSHQ4.json"
 	},
@@ -40,7 +40,7 @@
 		},
 		"lifecycle": {
 			"start_date": "2027-01-01T14:45:00.000Z",
-			"end_date": null
+			"end_date": "2027-01-02T05:10:05.989Z"
 		},
 		"record_path": "outages/2027/01/OUT-1MB8WSHT7.json"
 	},

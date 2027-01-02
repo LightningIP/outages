@@ -4,8 +4,8 @@
 	"type": "incident",
 	"planned": false,
 	"category": "internet",
-	"status": "identified",
-	"current_summary": "We know about an outage affecting nbn internet in Alphington, which started on Saturday 2 January 2027 at 1:43 am. We are working with nbn to restore service. The current estimate for restoration is Sunday 3 January 2027 at 10:00 am, Sydney time.",
+	"status": "resolved",
+	"current_summary": "This outage has been resolved.",
 	"impact": {
 		"customer": true,
 		"operational_impact": false,
@@ -31,8 +31,8 @@
 		"scheduled_end": null,
 		"estimated_restoration_at": "2027-01-02T23:00:00.000Z",
 		"actual_restoration_at": null,
-		"resolved_at": null,
-		"closed_at": null
+		"resolved_at": "2027-01-02T05:10:05.988Z",
+		"closed_at": "2027-01-02T05:10:05.988Z"
 	},
 	"cause": {
 		"reason": "A network site failure",
@@ -46,6 +46,13 @@
 		{
 			"update_time": "2027-01-01T15:10:07.975Z",
 			"content": "We have posted an outage affecting nbn internet in Alphington, and we are working with nbn to restore service.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		},
+		{
+			"update_time": "2027-01-02T05:10:05.988Z",
+			"content": "This outage has been resolved.",
 			"material_change": true,
 			"author": null,
 			"source": "vendor"

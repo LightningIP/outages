@@ -1,1 +1,47 @@
-[]
+[
+	{
+		"reference": "OUT-1MB8WSHRP",
+		"title": "nbn outage in Alphington",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2027-01-01T14:43:00.000Z",
+			"end_date": "2027-01-02T05:10:05.988Z"
+		},
+		"record_path": "outages/2027/01/OUT-1MB8WSHRP.json"
+	},
+	{
+		"reference": "OUT-1MB8WSHQ4",
+		"title": "nbn outage in Alphington",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2027-01-01T14:45:00.000Z",
+			"end_date": "2027-01-02T05:10:05.985Z"
+		},
+		"record_path": "outages/2027/01/OUT-1MB8WSHQ4.json"
+	},
+	{
+		"reference": "OUT-1MB8WSHT7",
+		"title": "nbn outage in Alphington",
+		"planned": false,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2027-01-01T14:45:00.000Z",
+			"end_date": "2027-01-02T05:10:05.989Z"
+		},
+		"record_path": "outages/2027/01/OUT-1MB8WSHT7.json"
+	}
+]
