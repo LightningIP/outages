@@ -1,0 +1,54 @@
+{
+	"reference": "MNT-1MBC0BPH3",
+	"title": "Planned nbn maintenance in Chiltern",
+	"type": "maintenance",
+	"planned": true,
+	"category": "internet",
+	"status": "scheduled",
+	"current_summary": "nbn is doing planned maintenance that affects nbn internet in Chiltern. The maintenance window is from 7:00 am Monday 11 January 2027 to 7:00 pm Saturday 16 January 2027, Sydney time.",
+	"impact": {
+		"customer": true,
+		"operational_impact": false,
+		"impact_scope": "local",
+		"service_count": 3,
+		"service_types": [
+			"internet"
+		],
+		"states": [
+			"VIC"
+		],
+		"suburbs": [
+			"Chiltern"
+		],
+		"postcodes": [
+			"3683"
+		]
+	},
+	"lifecycle": {
+		"opened_at": "2027-01-10T20:00:00.000Z",
+		"detected_at": null,
+		"scheduled_start": "2027-01-10T20:00:00.000Z",
+		"scheduled_end": "2027-01-16T08:00:00.000Z",
+		"estimated_restoration_at": null,
+		"actual_restoration_at": null,
+		"resolved_at": null,
+		"closed_at": null
+	},
+	"cause": {
+		"reason": "Planned nbn maintenance",
+		"detailed": null,
+		"root": null,
+		"weather_related": null,
+		"third_party_damage": null,
+		"power_related": null
+	},
+	"updates": [
+		{
+			"update_time": "2027-01-02T20:10:07.574Z",
+			"content": "We have posted planned nbn maintenance for Chiltern, from 7:00 am Monday 11 January to 7:00 pm Saturday 16 January 2027, Sydney time.",
+			"material_change": true,
+			"author": null,
+			"source": "vendor"
+		}
+	]
+}

@@ -15,6 +15,51 @@
 		"record_path": "outages/2026/12/MNT-1M9WBJHZ2.json"
 	},
 	{
+		"reference": "MNT-1MBC0BPH3",
+		"title": "Planned nbn maintenance in Chiltern",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 3
+		},
+		"lifecycle": {
+			"start_date": "2027-01-10T20:00:00.000Z",
+			"end_date": "2027-01-16T08:00:00.000Z"
+		},
+		"record_path": "outages/2027/01/MNT-1MBC0BPH3.json"
+	},
+	{
+		"reference": "MNT-1MBC0BPJT",
+		"title": "Planned nbn maintenance in Howlong",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2027-01-10T20:00:00.000Z",
+			"end_date": "2027-01-16T08:00:00.000Z"
+		},
+		"record_path": "outages/2027/01/MNT-1MBC0BPJT.json"
+	},
+	{
+		"reference": "MNT-1MBC0BPM7",
+		"title": "Planned nbn maintenance in Jindera",
+		"planned": true,
+		"impact": {
+			"customer": true,
+			"impact_scope": "local",
+			"service_count": 1
+		},
+		"lifecycle": {
+			"start_date": "2027-01-10T20:00:00.000Z",
+			"end_date": "2027-01-16T08:00:00.000Z"
+		},
+		"record_path": "outages/2027/01/MNT-1MBC0BPM7.json"
+	},
+	{
 		"reference": "MNT-1M9T4CZN2",
 		"title": "Planned nbn maintenance in Ashfield and Campsie",
 		"planned": true,
